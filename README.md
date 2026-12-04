@@ -6,6 +6,10 @@
 
 ## Commencer
 
+Site public GitHub Pages : https://elhisse-clprepas.github.io/module06-Challenge-automne/
+
+La publication suit la branche `main`, dossier racine `/`. Le fichier `.nojekyll` permet de servir directement les ressources statiques. Un push sur `main` déclenche la mise à jour. La présentation portable S20 conserve son paquet de ressources `projet-support/supports/seance-20/presentation/dist/`, nécessaire à ses liens et téléchargements. Les autres builds et archives restent exclus.
+
 Ouvrir [index.html](index.html) avec un serveur local. Dans PowerShell, depuis
 ce dossier : `python -m http.server 8123 --bind 127.0.0.1`.
 Consulter http://127.0.0.1:8123/ et arrêter avec Ctrl+C.

@@ -1,0 +1,4 @@
+# The portable S20 presentation references these bundled static resources.
+# Keep this bundle available on GitHub Pages; other builds remain ignored.
+!dist/
+!dist/**
