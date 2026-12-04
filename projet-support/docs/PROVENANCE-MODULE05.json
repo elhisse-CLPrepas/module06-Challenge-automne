@@ -1,0 +1,770 @@
+{
+  "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05",
+  "copies": [
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\.gitignore",
+      "destination": ".gitignore",
+      "sha256": "6c712597b79beafd572760475f54fed8e3cd28b8817fccdd2bf4299969a0226f",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\icons\\favicon.svg",
+      "destination": "assets/icons/favicon.svg",
+      "sha256": "787ae4c1a2bdc8000e0f4d51149958ab266eceeda6f3d007d8a4fd82394c9ac2",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\icons\\icon-192.png",
+      "destination": "assets/icons/icon-192.png",
+      "sha256": "cb37179af2b8e9bbd5ce180d15526e51a2ef4efc6312194794419a2df130a7c1",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\icons\\icon-512.png",
+      "destination": "assets/icons/icon-512.png",
+      "sha256": "f5a780aead10a7f26453546e023cb89758b345b2ff809331ecaa74b7b9ea8b5c",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\icons\\icon-maskable-512.png",
+      "destination": "assets/icons/icon-maskable-512.png",
+      "sha256": "f5a780aead10a7f26453546e023cb89758b345b2ff809331ecaa74b7b9ea8b5c",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\images\\affiche-module-05.png",
+      "destination": "assets/images/affiche-module-05.png",
+      "sha256": "96ca430e9a72e1d17906ae2e2ff30b19647ebaa2bfc72c04be9103cae291a33a",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\images\\affiche-seance-19.png",
+      "destination": "assets/images/affiche-seance-19.png",
+      "sha256": "f5651f657d03903cad2d40e22b3fff762aa71d469556617e6d39ffa31d5398cb",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\images\\affiche-seance-20-versionnement.png",
+      "destination": "assets/images/affiche-seance-20-versionnement.png",
+      "sha256": "a24f96ee0d6163d47f3c491be485e2afe21289800e56741cca395b67d56c3d1f",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\images\\logo-ln-ia.png",
+      "destination": "assets/images/logo-ln-ia.png",
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\og-cover.png",
+      "destination": "assets/og-cover.png",
+      "sha256": "82d62a71bdaebd88e2774ff28df1024ea34defc94ae86d1c6331ab229997370f",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\assets\\og-cover.svg",
+      "destination": "assets/og-cover.svg",
+      "sha256": "fa9bc131c01c5fbc6604b13348bb4348186d1d8b3b674e56c821dff6d7c23173",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\CHANGELOG.md",
+      "destination": "CHANGELOG.md",
+      "sha256": "ef7e0121d16a705021521376b1ac551b98c566d63dcd5a3bbc718edc1b31f18d",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\css\\print.css",
+      "destination": "css/print.css",
+      "sha256": "4918e296d44dc6a4fb69e6ddccd3561d78373ef8daa93c3af84ec2d9eb0f3cb6",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\css\\styles.css",
+      "destination": "css/styles.css",
+      "sha256": "bfadd4f7c7b8a3e96d0f5749a1a25e71473238a06b2e726815646748e628b7a9",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\css\\tokens.css",
+      "destination": "css/tokens.css",
+      "sha256": "34a5ab355e1262d4ba95b3f811c8c809e5cc07a8b263221a59f5d7a0e715f0a9",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\data\\checklist.json",
+      "destination": "data/checklist.json",
+      "sha256": "f7980a6b1ff79c1ef448175e2fe48af1d5b087f15d4f7950254ca4d15a5caf21",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\data\\module.json",
+      "destination": "data/module.json",
+      "sha256": "31b78e156ea035cf416dfeb7e37e77be456a0980a22fe8f0393c903ca358b759",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\data\\projects.json",
+      "destination": "data/projects.json",
+      "sha256": "6256e21f1399189aca37c2f06ce67bc0e30353319f15573be9183f50a81afaf0",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\data\\prompts.json",
+      "destination": "data/prompts.json",
+      "sha256": "9d72ea7bf1b0bed92f1add88fea643c3101c48d9311cb9e6d5e0d892602cf786",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\data\\resources.json",
+      "destination": "data/resources.json",
+      "sha256": "ede70ccee27cff4d540ffaff54d3eebe68a0a218ee6631f3e76327945a6162ef",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\data\\sessions.json",
+      "destination": "data/sessions.json",
+      "sha256": "028044c1d9ab24e74b9c8f579530f0f7073f357e8530be345c48295a9b356bc8",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\DEPLOIEMENT.md",
+      "destination": "DEPLOIEMENT.md",
+      "sha256": "178650dad6783b6fb61e2a66ad84a5e85228d4395fbe3500c96b00cea5d2a6b8",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\deployment.json",
+      "destination": "deployment.json",
+      "sha256": "b50892bece2151057c64a72326540b2dbba8661bab09cf952aaee3295a1d256a",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\DECISIONS-P0.md",
+      "destination": "docs/DECISIONS-P0.md",
+      "sha256": "d8c7f949ee9a2d0c2b2d914862949f46514b5bc7d47f7b6af561e8a473008126",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\DECISIONS-P1-V2-A-VALIDER.md",
+      "destination": "docs/DECISIONS-P1-V2-A-VALIDER.md",
+      "sha256": "1f101f0a206901c3f0ecfd061caa2780683c9f5500acfc49099c7cf8fe33cd6f",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\preuve-deploiement-pages-S20.md",
+      "destination": "docs/preuve-deploiement-pages-S20.md",
+      "sha256": "de7fc8b9aa275a73204b31be3cdb91ebf4a351831812169a060fc14c90c84d3f",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\bilan.md",
+      "destination": "docs/recette-replay/bilan.md",
+      "sha256": "52688f9795ab6469f4591c0f783cbe58f0021b691f578b9be1220405fdf9dfe8",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\controle-public.json",
+      "destination": "docs/recette-replay/controle-public.json",
+      "sha256": "e59bdc2196e07cd1bd1d2f2650a7e849b1905910e42a47802e916098170e1e86",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\desktop.png",
+      "destination": "docs/recette-replay/desktop.png",
+      "sha256": "d2c884b5178eb01fa92086062493b2e42fcb09ffcd96e0d40cffa57197803366",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\mobile.png",
+      "destination": "docs/recette-replay/mobile.png",
+      "sha256": "88d90bd224cd2456369cdee9624971b319ec3e9a85030411d96d5026009061dc",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\public\\desktop.png",
+      "destination": "docs/recette-replay/public/desktop.png",
+      "sha256": "d2c884b5178eb01fa92086062493b2e42fcb09ffcd96e0d40cffa57197803366",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\public\\mobile.png",
+      "destination": "docs/recette-replay/public/mobile.png",
+      "sha256": "88d90bd224cd2456369cdee9624971b319ec3e9a85030411d96d5026009061dc",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\public\\resultats.json",
+      "destination": "docs/recette-replay/public/resultats.json",
+      "sha256": "b39202754cf4011a77d6492f1229cdca4a28521cff3edbf2eeb2d4eefe7e9a3a",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\docs\\recette-replay\\resultats.json",
+      "destination": "docs/recette-replay/resultats.json",
+      "sha256": "f546e690c57752df187e15768af42cc76c6e38da42a02fcb524fb7e309f43ee8",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\index.html",
+      "destination": "index.html",
+      "sha256": "5ce433f1d3c281905450732f0164162389e8f7883d28c79e5b9028f18b9dba3d",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\js\\app.js",
+      "destination": "js/app.js",
+      "sha256": "39c4dbf6aee262f0683b3d668e41835f881229c2c5b015fd3fa677a6ec5b889b",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\js\\data-loader.js",
+      "destination": "js/data-loader.js",
+      "sha256": "dfc4021801dffa10faf73a2e6c4fc5cb20511e86dbf700303ee628ae45f29560",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\js\\install.js",
+      "destination": "js/install.js",
+      "sha256": "1839cb82972dcf8b5c865458a8e039c2ef05f5a17a856df23b8d38b6cfcacb20",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\js\\progress.js",
+      "destination": "js/progress.js",
+      "sha256": "83e1128719a881a541a472760d576a053d7ccd28a39b5503c1118208c300fd65",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\js\\ui.js",
+      "destination": "js/ui.js",
+      "sha256": "09c57c90e533c01526d665f46aa2d1b372fdb28053ada83c56e3d16c403a6096",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\css\\styles.css",
+      "destination": "laboratoire-seance-19-v2/css/styles.css",
+      "sha256": "fe1e1ba4e652e44c71743cbb596a2c16cd48418c118cf74c4e8e54fac31f914d",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\data\\projets.json",
+      "destination": "laboratoire-seance-19-v2/data/projets.json",
+      "sha256": "9cf01916abbf187abd7cefbcf952a90869e480534bc1bc61a75720ac586a5e8f",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\data\\pwa-content-inventory.json",
+      "destination": "laboratoire-seance-19-v2/data/pwa-content-inventory.json",
+      "sha256": "89795dbf07969d08b88ffa0c48f66b7ea508b27056d3e4d3c04833786ebba402",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\index.html",
+      "destination": "laboratoire-seance-19-v2/index.html",
+      "sha256": "e6ead7deb7e2c8be184809019b4fd9113d9d240a3aa92cca687b951aea6a4a75",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\js\\app.js",
+      "destination": "laboratoire-seance-19-v2/js/app.js",
+      "sha256": "fe5e6979d5697ea30092cd0bc423685860a4de71a78b760e392068879ac70a29",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\preparation-pwa.html",
+      "destination": "laboratoire-seance-19-v2/preparation-pwa.html",
+      "sha256": "f2dfc50f23146c7716ab52dcea8316f591062fe5f7c49d90865aa25756917fb1",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\laboratoire-seance-19-v2\\preuve-19-json-pwa.md",
+      "destination": "laboratoire-seance-19-v2/preuve-19-json-pwa.md",
+      "sha256": "dd46039e312f6b1efacafeabfc1a231c931e100253390c6fe0c98b2b3b39657e",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\manifest.webmanifest",
+      "destination": "manifest.webmanifest",
+      "sha256": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\offline.html",
+      "destination": "offline.html",
+      "sha256": "90cf5095317a731466f7e234f79b0d1abd533c1d1d8172015fd98008c7bb931b",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\preuve-20-paquet-deployable.md",
+      "destination": "preuve-20-paquet-deployable.md",
+      "sha256": "a9282e56fbb118e43edade2086bc3f999e7ef14ac0bc3f926e17882cfa3eb984",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\RAPPORT-INTEGRATION-SEANCE-20-CLOTURE-2026-08-08.md",
+      "destination": "RAPPORT-INTEGRATION-SEANCE-20-CLOTURE-2026-08-08.md",
+      "sha256": "a376284b33187c21d440f85e6235351a77e3fc84fef8fa1334fb2130f7d8fa76",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\README.md",
+      "destination": "README.md",
+      "sha256": "3b347add2fc0050bd14d0298151ae6bf93a38284565277935944cc141a13f6a2",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\seance-20.html",
+      "destination": "seance-20.html",
+      "sha256": "975659869062ac59c5c9f84fa4758b4696ea0bb3c23ca16ab0b44d69e8a43a9b",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\service-worker.js",
+      "destination": "service-worker.js",
+      "sha256": "1b825aa874e676fc61be57b15b30c2f289cdab2cf822b34b2f39d08af825352c",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\AGENTS.md",
+      "destination": "supports/seance-20/AGENTS.md",
+      "sha256": "c371feabc77fb7733a97e54a24f53f552b9cf97ba6a9e3af47c8cd56648905dc",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\assets\\app.js",
+      "destination": "supports/seance-20/guide/assets/app.js",
+      "sha256": "5915a4de7a9efaf887022267012517c0ce67102ae12bccecba341049baa96bfe",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\assets\\logo-LN-IA.png",
+      "destination": "supports/seance-20/guide/assets/logo-LN-IA.png",
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\assets\\navigation.css",
+      "destination": "supports/seance-20/guide/assets/navigation.css",
+      "sha256": "76cf8b51e34452f774a04b22012675bf53ef5e2a687abba6599957b44770ab37",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\assets\\styles.css",
+      "destination": "supports/seance-20/guide/assets/styles.css",
+      "sha256": "a97ffd3b52e22b08bfae276d44ec9576daa9fbc8a1ed2d0acf4161527f51b0bb",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\index.html",
+      "destination": "supports/seance-20/guide/index.html",
+      "sha256": "8a625791ab9fcd33173fd9ede3d984322fd0a1a0be0ca9911b26fde3cdff0a53",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\RAPPORT-APRES-ACTION.md",
+      "destination": "supports/seance-20/guide/RAPPORT-APRES-ACTION.md",
+      "sha256": "8944f69956968d512415e639ebfbe8172bba94b896807d15039dee228fd7a03d",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide\\README.md",
+      "destination": "supports/seance-20/guide/README.md",
+      "sha256": "997c7798b6f33c9346143051658106251623ecf04b8142eafaf303cf471fbba2",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\guide-concepts-web-pwa.pdf",
+      "destination": "supports/seance-20/guide-concepts-web-pwa.pdf",
+      "sha256": "7cea7ab91bf55364ea120bb8f6c4577834a865d1c5e6231abbba39bfc0b81b74",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\INSTRUCTIONS-ATELIER-S20.md",
+      "destination": "supports/seance-20/INSTRUCTIONS-ATELIER-S20.md",
+      "sha256": "cff48e464f84019dfa4cbea8db9ca0319eae71db538e85071af83a1bfddfa566",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\assets\\logo-LN-IA.png",
+      "destination": "supports/seance-20/presentation/assets/logo-LN-IA.png",
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\enhancements.css",
+      "destination": "supports/seance-20/presentation/enhancements.css",
+      "sha256": "2041587ac913c6cd28a3e8516d492cd9fab26bfe7a43327e4c6ca01d80911a34",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\index.html",
+      "destination": "supports/seance-20/presentation/index.html",
+      "sha256": "e60a87bb136160de94dc4fbff7e99f1980b5fccb954adf64979d0162e778fe01",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\presentation.js",
+      "destination": "supports/seance-20/presentation/presentation.js",
+      "sha256": "a94f197333f8b8f94f41aaa3e492341deca099df45efb2e3978ae93eeb3e9cf2",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\RAPPORT-APRES-ACTION.md",
+      "destination": "supports/seance-20/presentation/RAPPORT-APRES-ACTION.md",
+      "sha256": "9e2023ebf0bac13c2315b7ef62d2cdf95e0d9b30eb144891c9bf974c84ad8c4e",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\README.md",
+      "destination": "supports/seance-20/presentation/README.md",
+      "sha256": "3e5f817d1a0de6b22f579630dff0ca5b3e7a9f12a191bea368bf3eed46ef49a6",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation\\styles.css",
+      "destination": "supports/seance-20/presentation/styles.css",
+      "sha256": "50b9174b91cfc61c07116581956b1a45ce8a4aabd75749dfc5171bdfecc9b72a",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\presentation-S20.pdf",
+      "destination": "supports/seance-20/presentation-S20.pdf",
+      "sha256": "214d2b530fc250d971b204ec90d23f69dc3f3a510d5b4d0fa2cb31bcf985fd6a",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\supports\\seance-20\\PROMPT-MAITRE-PRODUCTION-S20.md",
+      "destination": "supports/seance-20/PROMPT-MAITRE-PRODUCTION-S20.md",
+      "sha256": "a6f4f06653ffead0b19ac3312be427b3d57e5fb03d8d8c582a60f19520aa8e79",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\tests\\CHECKLIST-FONDATION.md",
+      "destination": "tests/CHECKLIST-FONDATION.md",
+      "sha256": "246e201a2c1c90483bee3c961149d0ce43b7fcc7b12d6c974d8f41724de7b5d6",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\tests\\CHECKLIST-RECETTE-PWA.md",
+      "destination": "tests/CHECKLIST-RECETTE-PWA.md",
+      "sha256": "f4d095488e81386628bfc77cae4bfa9e430bd434320434e1a502eeea632a9e1b",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\tools\\build.mjs",
+      "destination": "tools/build.mjs",
+      "sha256": "51c6eeac62ccbb3c4f2bbc96a09ec6680e81ed8ff238d5e6eab47c77163feede",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\app-module-05\\tools\\check-links-ui.mjs",
+      "destination": "tools/check-links-ui.mjs",
+      "sha256": "f177ab85389637305be20af5a5c628ba93f27256f240bbe60604cbdcbe604eb7",
+      "role": "application-source-module05"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\approfondissement\\app-module-05\\index.html",
+      "destination": "supports/seance-20/presentation/dist/approfondissement/app-module-05/index.html",
+      "sha256": "611dda45c995158202e15532dd8732d7cfbfca38ac3a4ef42dd5caa7117d5cc6",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiche-S20.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiche-S20.png",
+      "sha256": "8b0b10839deb1429871191e2c7cd9bd606097d119947300c5ca5d31f6765b574",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\concepts.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/concepts.png",
+      "sha256": "45d8832c0b01ea6815d30a4906f88f67847455b53a770128dfcf1ffc7a741a14",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\depart.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/depart.png",
+      "sha256": "87ff2441fcb3fcc8c4982c08c67380f4aaf1baa92aecd9114da5f2c52c8dec01",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\livrable.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/livrable.png",
+      "sha256": "f5eebfa05ac55f9dccea367b8a43bd74f9cc26d91e6c5aa7021006a38dc86b51",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\module05.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/module05.png",
+      "sha256": "96ca430e9a72e1d17906ae2e2ff30b19647ebaa2bfc72c04be9103cae291a33a",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\relais.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/relais.png",
+      "sha256": "3e9a357f0c96c6174db5d9494f7b195b441797a0b0a19d5b913192137b85021d",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\s17.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/s17.png",
+      "sha256": "3df9fafcbfdb5d592d42852deb7f14dad580eddbb1d5392e6c5d771605117395",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\s18.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/s18.png",
+      "sha256": "cc21ae0a0ca7199e3e4375bb9b18256e4116fbd68c2bfafad249135eb4c0049e",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\s19.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/s19.png",
+      "sha256": "f5651f657d03903cad2d40e22b3fff762aa71d469556617e6d39ffa31d5398cb",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\s20.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/s20.png",
+      "sha256": "af825a1280390c7f9e7889a3f7fcf03775135169f93dac70bcbc62be573cf422",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\affiches\\versionnement-module06.png",
+      "destination": "supports/seance-20/presentation/dist/assets/affiches/versionnement-module06.png",
+      "sha256": "a24f96ee0d6163d47f3c491be485e2afe21289800e56741cca395b67d56c3d1f",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\bootstrap-icons-BeopsB42.woff",
+      "destination": "supports/seance-20/presentation/dist/assets/bootstrap-icons-BeopsB42.woff",
+      "sha256": "f55513b7b591cb84a3b87ff0e34ea24d4831d6fedc22e54b911ca64b5b544a15",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\bootstrap-icons-mSm7cUeB.woff2",
+      "destination": "supports/seance-20/presentation/dist/assets/bootstrap-icons-mSm7cUeB.woff2",
+      "sha256": "6c75710364a1ca5604267716f6d28997b26319fdb078cf11e0b42ab66ff2ea61",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\favicon.png",
+      "destination": "supports/seance-20/presentation/dist/assets/favicon.png",
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\logo-LN-IA.png",
+      "destination": "supports/seance-20/presentation/dist/assets/logo-LN-IA.png",
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\continuite\\app-module-05\\index.html",
+      "destination": "supports/seance-20/presentation/dist/continuite/app-module-05/index.html",
+      "sha256": "20e2dac61d493cfedc995b065b0d8a7cf24fcc5ecd1cb56cea9fd00704ec7cc5",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\continuite\\app-module-05\\laboratoire-seance-19-v2\\index.html",
+      "destination": "supports/seance-20/presentation/dist/continuite/app-module-05/laboratoire-seance-19-v2/index.html",
+      "sha256": "7082281ec03beba0d01e399875076b9a42ea7339b80cf7734604009aaacfc688",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\continuite\\s19-v2\\index.html",
+      "destination": "supports/seance-20/presentation/dist/continuite/s19-v2/index.html",
+      "sha256": "3452e2f29a39b77c58171be3247f2c2db4a543202da399b0b8eaeeea7d74984a",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\PROMPT-MAITRE-MODULE-05.md",
+      "destination": "supports/seance-20/presentation/dist/supports/PROMPT-MAITRE-MODULE-05.md",
+      "sha256": "d9ff9f723961c35f8973aaf2c0b0f88417e77f12ccff823d266453ced1085534",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\REPERES-S20-ETE-AUTOMNE.md",
+      "destination": "supports/seance-20/presentation/dist/supports/REPERES-S20-ETE-AUTOMNE.md",
+      "sha256": "b2d5e62f1d973cf060aecad5fdb2465938d7920c29bfd3191762a35334989e23",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\approfondissement-PWA-S20.zip",
+      "destination": "supports/seance-20/presentation/dist/supports/approfondissement-PWA-S20.zip",
+      "sha256": "40c20a9afefd55c2f9c09263611ac4d1756281df9e47ef1e699c75c1b6aa2dd5",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\carnet-technique-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/carnet-technique-S20.md",
+      "sha256": "e3b724e734ff91a5a5a643b019487b36f7d7e04fbe86b81a3339ecde94866c4b",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\cas-laboratoire-S20.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/cas-laboratoire-S20.pdf",
+      "sha256": "aea24070de4fcd22c3e51cccf916ea8e03121eb61bdc600cf7ff9ba174ba04ae",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\cas\\laboratoire-json-v1-v2.zip",
+      "destination": "supports/seance-20/presentation/dist/supports/cas/laboratoire-json-v1-v2.zip",
+      "sha256": "1492bd1b74d1b75b6bbe93c4580f157651e78b023fc7ae720884144170ca0e79",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\checklist-paquet-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/checklist-paquet-S20.md",
+      "sha256": "27a80e5d2318d70ce6824292b0ea3ddf7f68870e4e50c36a18f10b65328d538e",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\conducteur-S20.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/conducteur-S20.pdf",
+      "sha256": "14a03f73cc5ee729f189fbc67e35b210a612f03625728f2b991036e9c9bff5f2",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\fiche-candidat-S20.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/fiche-candidat-S20.pdf",
+      "sha256": "b9c31090d5d2ffaa9dab70206e51c7cc846fcc949f13a05df27e025a6d5c56c5",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\guide-concepts-web-pwa.docx",
+      "destination": "supports/seance-20/presentation/dist/supports/guide-concepts-web-pwa.docx",
+      "sha256": "6d11326df2df137bd031408688d0cf98ad7f136f1a10d97fd41e53afbdf91a79",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\guide-concepts-web-pwa.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/guide-concepts-web-pwa.pdf",
+      "sha256": "7cea7ab91bf55364ea120bb8f6c4577834a865d1c5e6231abbba39bfc0b81b74",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\guide-recette-S20.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/guide-recette-S20.pdf",
+      "sha256": "56e9970a599a41b758ec1aa09c98559edcb3a2b4ada3671bbe5b2a72dc3af920",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\kit-candidat-S20.zip",
+      "destination": "supports/seance-20/presentation/dist/supports/kit-candidat-S20.zip",
+      "sha256": "cb7cfe623f3072dfbebccdb73253a7797b35b9508bb65420b94751f2fffe237f",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\kit-candidat\\06-PORTFOLIO\\grille-revue-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/kit-candidat/06-PORTFOLIO/grille-revue-S20.md",
+      "sha256": "be7b717a7ff651616fc4da76cd87557da4d8cb56dd8984ebb98023a96bf9dff3",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\kit-candidat\\06-PORTFOLIO\\index-portfolio.md",
+      "destination": "supports/seance-20/presentation/dist/supports/kit-candidat/06-PORTFOLIO/index-portfolio.md",
+      "sha256": "89c4bde6a71d2ea922fbf49b3e8b7bdefcd86d5658bac7f4dc3b8c4f3a9a476d",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\kit-candidat\\06-PORTFOLIO\\preuve-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/kit-candidat/06-PORTFOLIO/preuve-S20.md",
+      "sha256": "7a26b8f4fc07cf807898b277a541ce9cf374b98e9e520e5eb9abf4d7fef152a0",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\kit-candidat\\06-PORTFOLIO\\preuves-module-05.md",
+      "destination": "supports/seance-20/presentation/dist/supports/kit-candidat/06-PORTFOLIO/preuves-module-05.md",
+      "sha256": "99d35b2be29577c4ba6b7179135f25d1828ede101fd9771c887f2e191e639ee1",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\kit-candidat\\06-PORTFOLIO\\relais-S21.md",
+      "destination": "supports/seance-20/presentation/dist/supports/kit-candidat/06-PORTFOLIO/relais-S21.md",
+      "sha256": "d028433d668902df0ef8709c7ea0d2fc5e0341b2600d56f1b299ddf7772b6ccf",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\notes-formateur-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/notes-formateur-S20.md",
+      "sha256": "0f456905673a5474aac0353b6c0fe897c9cd3a2c9c70b9074e885c32b0e27e6b",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\presentation-S20.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/presentation-S20.pdf",
+      "sha256": "214d2b530fc250d971b204ec90d23f69dc3f3a510d5b4d0fa2cb31bcf985fd6a",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\presentation-S20.pptx",
+      "destination": "supports/seance-20/presentation/dist/supports/presentation-S20.pptx",
+      "sha256": "8db8a18bd704bc4ed1a15e478ea42a9cc1f73065cbdfe428a608aa21bd22b510",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\production-S20\\AGENTS.md",
+      "destination": "supports/seance-20/presentation/dist/supports/production-S20/AGENTS.md",
+      "sha256": "c371feabc77fb7733a97e54a24f53f552b9cf97ba6a9e3af47c8cd56648905dc",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\production-S20\\INSTRUCTIONS-ATELIER-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/production-S20/INSTRUCTIONS-ATELIER-S20.md",
+      "sha256": "cff48e464f84019dfa4cbea8db9ca0319eae71db538e85071af83a1bfddfa566",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\production-S20\\PROMPT-MAITRE-PRODUCTION-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/production-S20/PROMPT-MAITRE-PRODUCTION-S20.md",
+      "sha256": "a6f4f06653ffead0b19ac3312be427b3d57e5fb03d8d8c582a60f19520aa8e79",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\prompts-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/prompts-S20.md",
+      "sha256": "1447df95ec5a30163fec32c9cd9445fd52ad5fb7d5f5ba1b6f625cab42ee040c",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\recette-PWA-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/recette-PWA-S20.md",
+      "sha256": "fd3927c31e7760d3733c8475bd34fe247f3d801621f19e27025315352b099ecf",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\revision-S20.pdf",
+      "destination": "supports/seance-20/presentation/dist/supports/revision-S20.pdf",
+      "sha256": "9780fcae7a9559a47608d0461cb284b2d64351304267f8aaf27d9bf0bf9348a5",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\supports\\trame-orale-S20.md",
+      "destination": "supports/seance-20/presentation/dist/supports/trame-orale-S20.md",
+      "sha256": "34079ca3dc5202ff8edcf2aff47727d836af85c5331b8af00764495fa9088c91",
+      "role": "dependance-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\index-3PEl9bSq.js",
+      "destination": "supports/seance-20/presentation/dist/assets/index-3PEl9bSq.js",
+      "sha256": "024f4ad2c5f878a71ea57c1df2bf89f5b9d271b5f3dc7c33c93e89d78a296c74",
+      "role": "actif-presentation-S20"
+    },
+    {
+      "source": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-05\\atelier-seance-20-ln-ia\\dist\\assets\\style-CEaqxu8U.css",
+      "destination": "supports/seance-20/presentation/dist/assets/style-CEaqxu8U.css",
+      "sha256": "bc985707b3a14af843c5fdf3c27b85ab9938b7ce97917822769c6d50f01798d2",
+      "role": "actif-presentation-S20"
+    }
+  ],
+  "adaptations": [
+    "README et avertissement Module06",
+    "Bandeau de retour au Module06",
+    "Cache et progression isolés",
+    "Manifeste de copie pédagogique",
+    "Publication non configurée",
+    "Dépendances de présentation S20 complétées",
+    "Modèles Module06 vierges"
+  ]
+}

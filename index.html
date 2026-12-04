@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Présentation pédagogique interactive de la séance 21 du Module 06 LN-IA : comprendre et organiser son projet numérique.">
+  
+  <meta name="theme-color" content="#06142f">
+  <title>Séance 21 — Comprendre et organiser | LN-IA</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/prompts-seance-21.css">
+<!-- LNIA-AUTHOR-HEAD -->
+<meta name="author" content="Prof. Abderrahman EL HISSE">
+
+<link rel="author" href="05-AUTEUR-LN-IA/index.html">
+<link rel="stylesheet" href="assets/css/auteur-footer.css">
+<script type="application/ld+json" id="lnia-author-schema">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person", "name": "Abderrahman EL HISSE", "honorificPrefix": "Prof.", "jobTitle": "Professeur agrégé de Physique · Coach certifié", "url": "https://elhisse-clprepas.github.io/auteur-ln-ia/", "image": "https://clprepas.com/atelier-module06-ln-ia/05-AUTEUR-LN-IA/assets/prof-el-hisse.png", "sameAs": ["https://clprepas.com/auteur/", "https://www.linkedin.com/in/abderrahman-el-hisse-556b693b5/", "https://www.facebook.com/abdou.elhisse/"], "affiliation": {"@type": "Organization", "name": "LAB-NUMÉRIQUE-IA"}}, {"@type": "WebPage", "name": "Séance 21 — Comprendre et organiser | LN-IA", "inLanguage": "fr", "author": {"@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person"}, "url": "https://clprepas.com/atelier-module06-ln-ia/"}]}</script>
+<link rel="canonical" href="https://clprepas.com/atelier-module06-ln-ia/">
+<!-- /LNIA-AUTHOR-HEAD -->
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header" id="accueil">
+    <a class="brand" href="#accueil" aria-label="LN-IA — Retour en haut">
+      <img src="logo-LN-IA.png" alt="Logo LN-IA">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="#calendrier">Calendrier</a><a href="#mission">Mission</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#vocabulaire">Glossaire</a>
+      <a href="#prompts">Prompts</a>
+      <a href="#preuve">Preuve 21</a>
+      <a href="commandes-git.html">Git</a>
+      <a href="parcours-module06.html">S21–S24</a><a href="03-MESSAGES-WhatsApp/index.html">Messages</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero section-dark">
+      <div class="hero-grid shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Challenge 100 Jours · Relance automne 2026 · S21</p>
+          <h1>Comprendre et organiser<br><span>son projet numérique</span></h1>
+          <p><strong>S21 · Vendredi 4 décembre 2026 · 90 à 120 minutes</strong></p><p class="lead">Passer d’un dossier vécu comme une accumulation à un système que l’on peut retrouver, expliquer, protéger et transmettre.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#parcours">Commencer la séance</a>
+            <a class="button button-ghost" href="fiche-preuve-21.html">Ouvrir la fiche Preuve 21</a>
+          </div>
+          <dl class="hero-facts" aria-label="Informations de séance">
+            <div><dt>Durée</dt><dd>90 à 120 min</dd></div>
+            <div><dt>Méthode</dt><dd>Observer avant d’agir</dd></div>
+            <div><dt>Sortie</dt><dd>3 livrables</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-poster reveal">
+          <div style="padding:2rem;background:#10213d;color:#fff;border:1px solid #b99b55;border-radius:18px"><p>RELANCE AUTOMNE · CHALLENGE 100 JOURS</p><h2>SÉANCE 21</h2><p style="font-size:1.5rem">Vendredi 4 décembre 2026</p><p>Comprendre et organiser son projet numérique</p><p>Observer → Nommer → Classer → Prouver</p><p>Module 06 · LAB-NUMÉRIQUE-IA</p></div>
+          <figcaption>Vendredi 4 décembre 2026 · Produire → Nommer → Classer → Prouver</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="calendrier"><p><a class="button" href="01-SEANCES/pack-documentaire-seance-21-v1-a-valider/README.md">Pack complet S21</a> <a class="button" href="02-GUIDES/guide-git-github-pages-module06-reference.pdf">Guide Git de référence</a></p><p class="eyebrow">Challenge 100 Jours · Relance automne 2026</p><h2>Module 06 · du 4 au 14 décembre</h2><p>Proposition V1 · À VALIDER. Horaires à préciser. S24 clôture le module.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem"><article class="card"><p class="eyebrow">Séance 21</p><h3>Comprendre et organiser son projet numérique</h3><p><time datetime="2026-12-04">Vendredi 4 décembre 2026</time></p><p>Inventaire, arborescence, convention de nommage et preuve 21.</p><a class="button button-primary" href="#parcours">Ouvrir S21</a></article><article class="card"><p class="eyebrow">Séance 22</p><h3>Manipuler dans l’atelier VS Code/Codex</h3><p><time datetime="2026-12-07">Lundi 7 décembre 2026</time></p><p>Action contrôlée, test, revue du diff, commit local et preuve 22.</p><a class="button button-primary" href="seance-22.html">Ouvrir S22</a></article><article class="card"><p class="eyebrow">Séance 23</p><h3>Approfondir Git et GitHub</h3><p><time datetime="2026-12-11">Vendredi 11 décembre 2026</time></p><p>Historique lisible, exclusions, partage contrôlé et preuve 23.</p><a class="button button-primary" href="seance-23.html">Ouvrir S23</a></article><article class="card"><p class="eyebrow">Séance 24</p><h3>Produire, contrôler et prouver</h3><p><time datetime="2026-12-14">Lundi 14 décembre 2026</time></p><p>Workflow testé, README, portfolio, oral de trois minutes et clôture du module.</p><a class="button button-primary" href="seance-24.html">Ouvrir S24</a></article></div></section><section class="principle-bar" aria-label="Principe LN-IA">
+      <div class="shell principle-grid">
+        <strong>L’IA propose.</strong>
+        <strong>Le candidat comprend.</strong>
+        <strong>Le formateur contrôle.</strong>
+        <strong>Le livrable prouve.</strong>
+      </div>
+    </section>
+
+    <section class="section shell" id="mission"><p class="notice">Les diagnostics chiffrés et exemples datés d’août sont historiques. Refaire l’inventaire du projet de la relance.</p>
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 · La mission</p>
+        <h2>L’autonomie numérique commence par l’organisation.</h2>
+        <p>Un fichier retrouvé, expliqué et daté devient utilisable. Un livrable classé devient une preuve.</p>
+      </div>
+      <div class="objective-grid">
+        <article class="card reveal"><span class="card-number">01</span><h3>Distinguer</h3><p>Source, travail, livrable, preuve, archive et élément à exclure.</p></article>
+        <article class="card reveal"><span class="card-number">02</span><h3>Inventorier</h3><p>Lire un dossier sans le modifier et repérer les noms ambigus.</p></article>
+        <article class="card reveal"><span class="card-number">03</span><h3>Organiser</h3><p>Proposer une arborescence simple, utile et expliquée.</p></article>
+        <article class="card reveal"><span class="card-number">04</span><h3>Protéger</h3><p>Identifier les doublons, les chemins fragiles et les données sensibles.</p></article>
+        <article class="card reveal"><span class="card-number">05</span><h3>Nommer</h3><p>Appliquer une convention fiable : sujet-version-statut.extension.</p></article>
+        <article class="card reveal"><span class="card-number">06</span><h3>Prouver</h3><p>Distinguer les propositions des actions réellement observées.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="parcours">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 · Le parcours chronométré</p>
+          <h2>Une progression visible, de la compréhension à la preuve.</h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><time>0–10</time><div><h3>Relier les modules 05 et 06</h3><p>Choisir le projet support et confirmer la copie de travail.</p><div class="proof-actions"><a class="button button-primary" href="relier-modules-05-06-projet-support.html" target="_blank" rel="noopener">Ouvrir la fiche d’introduction</a></div></div></li>
+          <li class="reveal"><time>10–25</time><div><h3>Nommer le désordre</h3><p>Observer un dossier dispersé et introduire l’hygiène numérique.</p><div class="proof-actions"><a class="button button-primary" href="hygiene-numerique-blocage-codex.html" target="_blank" rel="noopener">Ouvrir la démonstration Codex</a></div></div></li>
+          <li class="reveal"><time>25–40</time><div><h3>Comprendre les catégories</h3><p>Distinguer ce qui sert à produire, livrer, prouver, archiver ou exclure.</p><div class="proof-actions"><a class="button button-primary" href="comprendre-categories-projet.html" target="_blank" rel="noopener">Ouvrir la fiche des catégories</a><a class="button button-ghost" href="glossaire-module-06.html" target="_blank" rel="noopener">Réviser avec les flashcards</a></div></div></li>
+          <li class="reveal"><time>40–55</time><div><h3>Inventorier en lecture seule</h3><p>Compter, classer et signaler sans déplacer ni supprimer.</p><div class="proof-actions"><a class="button button-primary" href="inventorier-projet-lecture-seule.html" target="_blank" rel="noopener">Ouvrir la fiche d’inventaire</a></div></div></li>
+          <li class="reveal"><time>55–75</time><div><h3>Concevoir la cible</h3><p>Construire une arborescence commentée adaptée au projet.</p><div class="proof-actions"><a class="button button-primary" href="concevoir-arborescence-cible.html" target="_blank" rel="noopener">Ouvrir la fiche d’arborescence</a></div></div></li>
+          <li class="reveal"><time>75–90</time><div><h3>Bien nommer</h3><p>Définir la convention et vérifier cinq exemples avant/après.</p><div class="proof-actions"><a class="button button-primary" href="bien-nommer-convention-fichiers.html" target="_blank" rel="noopener">Ouvrir l’atelier de nommage</a></div></div></li>
+          <li class="reveal"><time>90–105</time><div><h3>Relire</h3><p>Identifier les risques, les liens fragiles et le retour arrière.</p><div class="proof-actions"><a class="button button-primary" href="relire-risques-liens-retour-arriere.html" target="_blank" rel="noopener">Ouvrir l’atelier de relecture</a></div></div></li>
+          <li class="reveal"><time>105–120</time><div><h3>Constituer la preuve</h3><p>Renseigner le résultat observé et la décision humaine.</p><div class="proof-actions"><a class="button button-primary" href="constituer-preuve-resultat-decision.html" target="_blank" rel="noopener">Constituer la preuve</a></div></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section shell" id="vocabulaire">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 · Le langage commun</p>
+        <h2>Huit mots pour expliquer son projet.</h2>
+      </div>
+      <div class="glossary-grid">
+        <article class="term reveal"><h3>Arborescence</h3><p>Organisation hiérarchique des dossiers et fichiers.</p></article>
+        <article class="term reveal"><h3>Chemin</h3><p>Adresse d’un fichier dans le projet.</p></article>
+        <article class="term reveal"><h3>Source</h3><p>Élément utilisé pour produire.</p></article>
+        <article class="term reveal"><h3>Livrable</h3><p>Résultat destiné à être contrôlé ou transmis.</p></article>
+        <article class="term reveal"><h3>Preuve</h3><p>Trace de ce qui a été réalisé et vérifié.</p></article>
+        <article class="term reveal"><h3>Archive</h3><p>Version conservée mais inactive.</p></article>
+        <article class="term reveal"><h3>Version</h3><p>État identifiable d’un document ou projet.</p></article>
+        <article class="term reveal"><h3>Commit</h3><p>Enregistrement Git accompagné d’un message.</p></article>
+      </div>
+      <div class="resource-links reveal">
+        <h3>Approfondir au moment prévu : 25–40 minutes</h3>
+        <p>Réviser les 27 notions du Module 06 avec des définitions détaillées, des exemples et un suivi local de progression.</p>
+        <div class="proof-actions">
+          <a class="button button-primary" href="glossaire-module-06.html" target="_blank" rel="noopener">Ouvrir les flashcards du glossaire</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="atelier">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 · Démonstration</p>
+          <h2>Organiser sans casser.</h2>
+          <p>Le formateur travaille sur une copie pédagogique. La source reste protégée.</p>
+        </div>
+        <div class="demo-grid">
+          <article class="demo-panel reveal">
+            <span class="status status-danger">Avant · nom ambigu</span>
+            <pre><code>nouveau document final 2.md</code></pre>
+            <p>Le nom ne permet pas d’identifier clairement la fonction, la version ni le statut.</p>
+          </article>
+          <div class="demo-arrow" aria-hidden="true">→</div>
+          <article class="demo-panel reveal">
+            <span class="status status-success">Après · proposition</span>
+            <pre><code>03-documents/
+└── guide-securite-v2-a-valider.md</code></pre>
+            <p>La proposition est explicable. Elle n’est appliquée qu’après validation.</p>
+          </article>
+        </div>
+        <div class="tree-card reveal">
+          <div>
+            <p class="eyebrow">Arborescence de référence</p>
+            <h3>Chaque dossier doit avoir une fonction réelle.</h3>
+          </div>
+          <pre><code>challenge-100j-nom-prenom/
+├── 00-identification/
+├── 01-objectifs/
+├── 02-prompts/
+├── 03-documents/
+├── 04-communication/
+├── 05-web/
+├── 06-workflows/
+├── 07-portfolio/
+└── README.md</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="fiche-candidat">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 · Fiche candidat</p>
+        <h2>Observer son propre projet.</h2>
+      </div>
+      <div class="worksheet-grid">
+        <article class="worksheet reveal"><h3>Projet support</h3><ul><li>Nom et objectif</li><li>Public</li><li>Livrable principal</li><li>Emplacement de la copie</li></ul></article>
+        <article class="worksheet reveal"><h3>Inventaire rapide</h3><ul><li>Dossiers et fichiers</li><li>Formats principaux</li><li>Noms ambigus</li><li>Doublons et fichiers volumineux</li></ul></article>
+        <article class="worksheet reveal"><h3>Catégories</h3><div class="tag-list"><span>SOURCE</span><span>TRAVAIL</span><span>LIVRABLE</span><span>PREUVE</span><span>ARCHIVE</span><span>À EXCLURE</span></div></article>
+        <article class="worksheet reveal"><h3>Phrase de synthèse</h3><blockquote>Avant cette séance mon dossier…<br>Après cette séance je peux…<br>La prochaine amélioration sera…</blockquote></article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="prompts">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">06 · Prompts candidats</p>
+          <h2>Cinq étapes, une autorisation humaine.</h2>
+          <p>Les prompts 21-A à 21-C ne modifient aucun fichier. Le prompt 21-D exige une validation explicite.</p>
+        </div>
+        <div class="accordion-list">
+          <details class="prompt-card reveal" open>
+            <summary><span>21-A</span> Inventorier sans modifier</summary>
+            <div><p><strong>Niveau :</strong> lecture seule. Remplacer les champs entre crochets avant utilisation.</p><pre id="prompt-21-a"><code>Tu es assistant d’organisation numérique dans le cadre LN-IA.
+Analyse en lecture seule le dossier [CHEMIN_DE_LA_COPIE_DE_TRAVAIL].
+
+Objectif du projet : [OBJECTIF].
+Livrable principal : [LIVRABLE].
+
+Produis :
+1. l’arborescence actuelle ;
+2. un inventaire par type et par fonction ;
+3. les noms ambigus ;
+4. les doublons possibles sans les supprimer ;
+5. les fichiers volumineux ou reproductibles ;
+6. les emplacements susceptibles de contenir des données sensibles sans afficher ces données ;
+7. les questions à me poser.
+
+Ne renomme, ne déplace et ne supprime rien.
+Termine par : DIAGNOSTIC D’ORGANISATION À VALIDER.</code></pre><button class="copy-button" type="button" data-copy-target="prompt-21-a">Copier le prompt 21-A</button></div>
+          </details>
+          <details class="prompt-card reveal"><summary><span>21-B</span> Proposer une arborescence</summary><div><p><strong>Niveau :</strong> proposition sans modification, après validation de l’inventaire.</p><pre id="prompt-21-b"><code>À partir de l’inventaire validé de mon projet, propose une arborescence simple.
+
+Contraintes :
+- conserver les dossiers existants utiles ;
+- classer par fonction ;
+- prévoir 06-workflows et 07-portfolio ;
+- éviter les dossiers sans usage ;
+- signaler les liens qui pourraient casser après un déplacement ;
+- ne rien modifier.
+
+Pour chaque dossier, explique son rôle en une phrase.
+Ajoute un tableau : ancien chemin, nouveau chemin proposé, raison, risque, validation requise.</code></pre><button class="copy-button" type="button" data-copy-target="prompt-21-b">Copier le prompt 21-B</button></div></details>
+          <details class="prompt-card reveal"><summary><span>21-C</span> Construire la convention de nommage</summary><div><p><strong>Niveau :</strong> proposition sans renommage. Remplacer le nom du projet.</p><pre id="prompt-21-c"><code>Construis une convention de nommage adaptée à mon projet [NOM_DU_PROJET].
+
+Format de base : sujet-version-statut.extension.
+Statuts : brouillon, a-completer, a-corriger, a-valider, valide, archive.
+
+Produis :
+- les règles ;
+- dix exemples avant/après à partir de mon inventaire ;
+- les cas particuliers pour images, preuves et versions ;
+- les mots à éviter ;
+- une checklist de contrôle.
+
+Ne renomme aucun fichier.</code></pre><button class="copy-button" type="button" data-copy-target="prompt-21-c">Copier le prompt 21-C</button></div></details>
+          <details class="prompt-card reveal"><summary><span>21-D</span> Appliquer uniquement les opérations validées</summary><div><p class="warning"><strong>Point d’arrêt humain obligatoire :</strong> ne lancer ce prompt qu’après validation explicite du tableau.</p><pre id="prompt-21-d"><code>Applique uniquement les opérations explicitement validées dans le tableau ci-dessous :
+[COLLER_LES_OPERATIONS_VALIDEES]
+
+Avant l’action :
+- confirme le dossier cible ;
+- vérifie les conflits de noms ;
+- vérifie les liens relatifs concernés ;
+- propose un plan de retour arrière ;
+- arrête si une ambiguïté subsiste.
+
+Après l’action :
+- liste les changements réels ;
+- contrôle les fichiers déplacés ;
+- vérifie les liens concernés ;
+- ne supprime aucun doublon ;
+- produis un rapport après action.</code></pre><button class="copy-button" type="button" data-copy-target="prompt-21-d">Copier le prompt 21-D</button></div></details>
+          <details class="prompt-card reveal"><summary><span>21-E</span> Produire la preuve</summary><div><p><strong>Niveau :</strong> documentation fidèle des résultats observés.</p><pre id="prompt-21-e"><code>À partir de mes notes et des résultats réellement observés, rédige preuve-21-organisation.md.
+
+Inclure : objectif, état initial, inventaire, arborescence proposée, règles de nommage, actions réellement effectuées, tests, erreurs, corrections, données exclues, décision humaine et prochaine action.
+
+N’invente aucun résultat. Marque NON TESTÉ ou À COMPLÉTER si nécessaire.
+Termine par : PREUVE 21 PRÊTE POUR CONTRÔLE HUMAIN.</code></pre><button class="copy-button" type="button" data-copy-target="prompt-21-e">Copier le prompt 21-E</button></div></details>
+        </div>
+        <div class="resource-links reveal" aria-label="Ressources reliées aux prompts">
+          <h3>Ressources reliées à la copie pédagogique</h3>
+          <p>Ouvrir les ressources utiles sans quitter le parcours local de la séance.</p>
+          <div class="proof-actions">
+            <a class="button button-primary" href="fiche-preuve-21.html">Fiche professionnelle Preuve 21</a>
+            <a class="button button-ghost" href="commandes-git.html">Guide des commandes Git</a>
+            <a class="button button-ghost" href="assets/data/prompts-seance-21.json">Source JSON des prompts</a>
+            <a class="button button-ghost" href="README.md">Guide des ateliers</a>
+            <a class="button button-ghost" href="projet-support/index.html">Application du Module 05</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="controle">
+      <div class="section-heading reveal">
+        <p class="eyebrow">07 · Contrôle de fin</p>
+        <h2>La preuve se construit par vérification.</h2>
+      </div>
+      <div class="check-layout">
+        <div class="checklist reveal" data-checklist>
+          <label><input type="checkbox"> Projet support identifié</label>
+          <label><input type="checkbox"> Copie de travail confirmée</label>
+          <label><input type="checkbox"> Diagnostic réalisé avant modification</label>
+          <label><input type="checkbox"> Arborescence actuelle enregistrée</label>
+          <label><input type="checkbox"> Doublons signalés sans suppression</label>
+          <label><input type="checkbox"> Données sensibles signalées sans exposition</label>
+          <label><input type="checkbox"> Risques sur les chemins identifiés</label>
+          <label><input type="checkbox"> Convention de nommage écrite</label>
+          <label><input type="checkbox"> Cinq exemples avant/après contrôlés</label>
+          <label><input type="checkbox"> Preuve 21 renseignée</label>
+        </div>
+        <aside class="progress-card reveal">
+          <p class="eyebrow">Progression locale</p>
+          <strong><span data-progress-value>0</span>%</strong>
+          <div class="progress-track" aria-hidden="true"><span data-progress-bar></span></div>
+          <p>Cette progression reste dans votre navigateur. Elle ne remplace pas la validation du pilote.</p>
+          <button type="button" class="text-button" data-reset>Réinitialiser</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="preuve">
+      <div class="shell proof-grid">
+        <div class="reveal">
+          <p class="eyebrow">08 · Les trois livrables</p>
+          <h2>Organiser, nommer, prouver.</h2>
+          <div class="deliverables">
+            <code>06-workflows/arborescence-projet.md</code>
+            <code>06-workflows/convention-nommage.md</code>
+            <code>07-portfolio/preuve-21-organisation.md</code>
+          </div>
+          <div class="proof-actions">
+            <a class="button button-primary" href="fiche-preuve-21.html">Consulter la fiche professionnelle</a>
+            <a class="button button-ghost" href="commandes-git.html">Voir l’introduction à Git</a>
+          </div>
+        </div>
+        <figure class="proof-poster reveal">
+          <img src="assets/images/affiche-preuve-21.png" alt="Affiche Preuve 21 : organiser sans casser, prouver sans prétendre">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="galerie">
+      <div class="section-heading reveal">
+        <p class="eyebrow">09 · Galerie LN-IA</p>
+        <h2>Le Module 06 dans le parcours du Challenge.</h2>
+      </div>
+      <div class="poster-gallery">
+        
+        
+        
+        <button class="poster-card reveal" type="button" data-lightbox="assets/images/affiche-preuve-21.png" aria-label="Agrandir l’affiche Preuve 21"><img src="assets/images/affiche-preuve-21.png" alt="Affiche de la preuve 21"></button>
+      </div>
+    </section>
+
+    <section class="final-cta section-dark">
+      <div class="shell final-grid reveal">
+        <div>
+          <p class="eyebrow">Démonstration réelle</p>
+          <h2>Voir la copie pédagogique du Module 05.</h2>
+          <p>La PWA fonctionne par serveur HTTP local. Elle sert de projet support à l’organisation et à la preuve 21.</p>
+        </div>
+        <a class="button button-primary" href="projet-support/index.html">Ouvrir l’application pédagogique</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-grid">
+      <img src="logo-LN-IA.png" alt="LN-IA">
+      <p>LAB-NUMÉRIQUE-IA · Challenge 100 Jours · Relance automne 2026 · S21</p>
+      <p>Codex produit. Le pilote contrôle. Le livrable prouve.</p>
+    </div>
+<!-- LNIA-AUTHOR-START -->
+<section id="lnia-author" class="lnia-author-card" aria-labelledby="lnia-author-title">
+ <a class="lnia-author-portrait" href="05-AUTEUR-LN-IA/index.html" rel="author"><img src="05-AUTEUR-LN-IA/assets/prof-el-hisse.png" alt="Portrait du Prof. Abderrahman EL HISSE, auteur et pilote pédagogique LN-IA" width="112" height="112" loading="lazy" decoding="sync"></a>
+ <div class="lnia-author-copy"><p class="lnia-author-eyebrow">L’AUTEUR · LE PILOTAGE PÉDAGOGIQUE</p><h2 id="lnia-author-title"><a href="05-AUTEUR-LN-IA/index.html" rel="author">Prof. Abderrahman EL HISSE</a></h2><p class="lnia-author-role">Professeur agrégé de Physique · Coach certifié</p><p>Auteur et pilote pédagogique du Challenge 100 Jours LN-IA. Une pédagogie qui associe rigueur scientifique, pratique numérique et contrôle humain.</p><nav aria-label="En savoir plus sur l’auteur"><a class="lnia-author-button" href="05-AUTEUR-LN-IA/index.html" rel="author">Découvrir l’auteur et son parcours</a><a href="mailto:elhisse@clprepas.com">Contacter l’auteur</a></nav></div>
+ <a class="lnia-author-logo" href="05-AUTEUR-LN-IA/index.html"><img src="05-AUTEUR-LN-IA/assets/logo-LN-IA.png" alt="LAB-NUMÉRIQUE-IA — LN-IA" width="160" height="80" loading="lazy"></a>
+</section>
+<!-- LNIA-AUTHOR-END -->
+</footer>
+
+  <dialog class="lightbox" aria-label="Affiche agrandie">
+    <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
+    <img src="" alt="Affiche agrandie">
+  </dialog>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

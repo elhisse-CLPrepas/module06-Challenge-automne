@@ -1,0 +1,462 @@
+[
+  {
+    "chemin": ".gitignore",
+    "octets": 60,
+    "sha256": "85349e3d002410d996a5ee2759b04ee6803b17d1065a0f0fdd28add2c1bba2b0"
+  },
+  {
+    "chemin": "00-AVERTISSEMENT-COPIE-PEDAGOGIQUE.md",
+    "octets": 1069,
+    "sha256": "66e2e3024dec7f0e82f339fff990732fe8726388312c91014e686c9d76edebbf"
+  },
+  {
+    "chemin": "06-workflows/arborescence-projet.md",
+    "octets": 469,
+    "sha256": "611d450c54ff186d129ab4d78e435047635935bca1e713131f60f787810fe0c7"
+  },
+  {
+    "chemin": "06-workflows/convention-nommage.md",
+    "octets": 265,
+    "sha256": "f5250c6a3046d4621f5d7a17595169e2b73a30495342521e8c64417105e8de00"
+  },
+  {
+    "chemin": "06-workflows/dossier-atelier-vscode-codex.md",
+    "octets": 322,
+    "sha256": "66d173eb183e167bee6831b640d1f0dc61da4183ef9290efcf59527189162390"
+  },
+  {
+    "chemin": "06-workflows/initiation-git-github.md",
+    "octets": 343,
+    "sha256": "9d8d762e1ecfede804a407d35750b75057b908cb779e28a31556804561b494d4"
+  },
+  {
+    "chemin": "06-workflows/journal-decisions.md",
+    "octets": 269,
+    "sha256": "e8fb14b5ef3b3be62c3e3c592dec74bf6a80d3ebde1e96adacbe397a5c1229a5"
+  },
+  {
+    "chemin": "06-workflows/workflow-production-v1.md",
+    "octets": 282,
+    "sha256": "2fc5648930676bc39084436d544ff4dfbb153cf12461accb617a010fd7a23282"
+  },
+  {
+    "chemin": "07-portfolio/preuve-21-organisation.md",
+    "octets": 378,
+    "sha256": "794bc564e2f0089ed503f887e7fdc96c08dbd4c30c483657f63177d11886b1f8"
+  },
+  {
+    "chemin": "07-portfolio/preuve-22-atelier-numerique.md",
+    "octets": 378,
+    "sha256": "f1ea1d855fa0f5a2fa0d7f2c4068eb7b59f6edf575422aa9f5e56d027a82ca38"
+  },
+  {
+    "chemin": "07-portfolio/preuve-23-git-github.md",
+    "octets": 378,
+    "sha256": "dc26450ae45c4f6edba669d72c8202659fa77578577674779dd444b83704307c"
+  },
+  {
+    "chemin": "07-portfolio/preuve-24-documentation.md",
+    "octets": 378,
+    "sha256": "042a3fa2f7fcf95b6d3ee8a08d4372ebd39cb0e4b5a7da201338624e19098f35"
+  },
+  {
+    "chemin": "07-portfolio/preuves-module-06.md",
+    "octets": 296,
+    "sha256": "0549bc2b399540908653dbf3cc4ebb895d8ac5fc3556e238063d8d6362ab567c"
+  },
+  {
+    "chemin": "AGENTS.md",
+    "octets": 884,
+    "sha256": "f9c5ff7d556db2317db0a22caf0f6394b302571b40a9bc002530b1f5e66a95ba"
+  },
+  {
+    "chemin": "assets/icons/favicon.svg",
+    "octets": 626,
+    "sha256": "787ae4c1a2bdc8000e0f4d51149958ab266eceeda6f3d007d8a4fd82394c9ac2"
+  },
+  {
+    "chemin": "assets/icons/icon-192.png",
+    "octets": 5594,
+    "sha256": "cb37179af2b8e9bbd5ce180d15526e51a2ef4efc6312194794419a2df130a7c1"
+  },
+  {
+    "chemin": "assets/icons/icon-512.png",
+    "octets": 15467,
+    "sha256": "f5a780aead10a7f26453546e023cb89758b345b2ff809331ecaa74b7b9ea8b5c"
+  },
+  {
+    "chemin": "assets/icons/icon-maskable-512.png",
+    "octets": 15467,
+    "sha256": "f5a780aead10a7f26453546e023cb89758b345b2ff809331ecaa74b7b9ea8b5c"
+  },
+  {
+    "chemin": "assets/images/affiche-module-05.png",
+    "octets": 1897682,
+    "sha256": "96ca430e9a72e1d17906ae2e2ff30b19647ebaa2bfc72c04be9103cae291a33a"
+  },
+  {
+    "chemin": "assets/images/affiche-seance-19.png",
+    "octets": 1880782,
+    "sha256": "f5651f657d03903cad2d40e22b3fff762aa71d469556617e6d39ffa31d5398cb"
+  },
+  {
+    "chemin": "assets/images/affiche-seance-20-versionnement.png",
+    "octets": 2066508,
+    "sha256": "a24f96ee0d6163d47f3c491be485e2afe21289800e56741cca395b67d56c3d1f"
+  },
+  {
+    "chemin": "assets/images/logo-ln-ia.png",
+    "octets": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "chemin": "assets/og-cover.png",
+    "octets": 201970,
+    "sha256": "82d62a71bdaebd88e2774ff28df1024ea34defc94ae86d1c6331ab229997370f"
+  },
+  {
+    "chemin": "assets/og-cover.svg",
+    "octets": 1261,
+    "sha256": "fa9bc131c01c5fbc6604b13348bb4348186d1d8b3b674e56c821dff6d7c23173"
+  },
+  {
+    "chemin": "CHANGELOG.md",
+    "octets": 1555,
+    "sha256": "ef7e0121d16a705021521376b1ac551b98c566d63dcd5a3bbc718edc1b31f18d"
+  },
+  {
+    "chemin": "css/print.css",
+    "octets": 276,
+    "sha256": "4918e296d44dc6a4fb69e6ddccd3561d78373ef8daa93c3af84ec2d9eb0f3cb6"
+  },
+  {
+    "chemin": "css/styles.css",
+    "octets": 6379,
+    "sha256": "bfadd4f7c7b8a3e96d0f5749a1a25e71473238a06b2e726815646748e628b7a9"
+  },
+  {
+    "chemin": "css/tokens.css",
+    "octets": 237,
+    "sha256": "34a5ab355e1262d4ba95b3f811c8c809e5cc07a8b263221a59f5d7a0e715f0a9"
+  },
+  {
+    "chemin": "data/checklist.json",
+    "octets": 1265,
+    "sha256": "f7980a6b1ff79c1ef448175e2fe48af1d5b087f15d4f7950254ca4d15a5caf21"
+  },
+  {
+    "chemin": "data/module.json",
+    "octets": 529,
+    "sha256": "31b78e156ea035cf416dfeb7e37e77be456a0980a22fe8f0393c903ca358b759"
+  },
+  {
+    "chemin": "data/projects.json",
+    "octets": 1451,
+    "sha256": "6256e21f1399189aca37c2f06ce67bc0e30353319f15573be9183f50a81afaf0"
+  },
+  {
+    "chemin": "data/prompts.json",
+    "octets": 7101,
+    "sha256": "9d72ea7bf1b0bed92f1add88fea643c3101c48d9311cb9e6d5e0d892602cf786"
+  },
+  {
+    "chemin": "data/resources.json",
+    "octets": 1969,
+    "sha256": "ede70ccee27cff4d540ffaff54d3eebe68a0a218ee6631f3e76327945a6162ef"
+  },
+  {
+    "chemin": "data/sessions.json",
+    "octets": 1738,
+    "sha256": "028044c1d9ab24e74b9c8f579530f0f7073f357e8530be345c48295a9b356bc8"
+  },
+  {
+    "chemin": "DEPLOIEMENT.md",
+    "octets": 2151,
+    "sha256": "178650dad6783b6fb61e2a66ad84a5e85228d4395fbe3500c96b00cea5d2a6b8"
+  },
+  {
+    "chemin": "deployment.json",
+    "octets": 690,
+    "sha256": "eaa07552196a1a984612ffa08595736cbf2cf39645eb40ae5442c44b14c1fed0"
+  },
+  {
+    "chemin": "docs/DECISIONS-P0.md",
+    "octets": 1361,
+    "sha256": "d8c7f949ee9a2d0c2b2d914862949f46514b5bc7d47f7b6af561e8a473008126"
+  },
+  {
+    "chemin": "docs/DECISIONS-P1-V2-A-VALIDER.md",
+    "octets": 1096,
+    "sha256": "1f101f0a206901c3f0ecfd061caa2780683c9f5500acfc49099c7cf8fe33cd6f"
+  },
+  {
+    "chemin": "docs/preuve-deploiement-pages-S20.md",
+    "octets": 3076,
+    "sha256": "de7fc8b9aa275a73204b31be3cdb91ebf4a351831812169a060fc14c90c84d3f"
+  },
+  {
+    "chemin": "docs/PROVENANCE-MODULE05.json",
+    "octets": 46178,
+    "sha256": "218e9b5bb093c1f1df7bda1a453c2e5abc039e6445650a4d6afdf3e61c1c465f"
+  },
+  {
+    "chemin": "docs/README-SOURCE-MODULE05.md",
+    "octets": 2669,
+    "sha256": "11c55fd37582216fdcc66184585f598d319c297aa4b11020b6599c8016a87c44"
+  },
+  {
+    "chemin": "docs/recette-replay/bilan.md",
+    "octets": 2935,
+    "sha256": "52688f9795ab6469f4591c0f783cbe58f0021b691f578b9be1220405fdf9dfe8"
+  },
+  {
+    "chemin": "docs/recette-replay/controle-public.json",
+    "octets": 2505,
+    "sha256": "e59bdc2196e07cd1bd1d2f2650a7e849b1905910e42a47802e916098170e1e86"
+  },
+  {
+    "chemin": "docs/recette-replay/desktop.png",
+    "octets": 2052558,
+    "sha256": "d2c884b5178eb01fa92086062493b2e42fcb09ffcd96e0d40cffa57197803366"
+  },
+  {
+    "chemin": "docs/recette-replay/mobile.png",
+    "octets": 1397694,
+    "sha256": "88d90bd224cd2456369cdee9624971b319ec3e9a85030411d96d5026009061dc"
+  },
+  {
+    "chemin": "docs/recette-replay/public/desktop.png",
+    "octets": 2052558,
+    "sha256": "d2c884b5178eb01fa92086062493b2e42fcb09ffcd96e0d40cffa57197803366"
+  },
+  {
+    "chemin": "docs/recette-replay/public/mobile.png",
+    "octets": 1397694,
+    "sha256": "88d90bd224cd2456369cdee9624971b319ec3e9a85030411d96d5026009061dc"
+  },
+  {
+    "chemin": "docs/recette-replay/public/resultats.json",
+    "octets": 6485,
+    "sha256": "b39202754cf4011a77d6492f1229cdca4a28521cff3edbf2eeb2d4eefe7e9a3a"
+  },
+  {
+    "chemin": "docs/recette-replay/resultats.json",
+    "octets": 5928,
+    "sha256": "f546e690c57752df187e15768af42cc76c6e38da42a02fcb524fb7e309f43ee8"
+  },
+  {
+    "chemin": "index.html",
+    "octets": 9118,
+    "sha256": "37a6b6f986daf32875bf03955251635e3dc843d399bdf09d0082b644069d208a"
+  },
+  {
+    "chemin": "js/app.js",
+    "octets": 3475,
+    "sha256": "39c4dbf6aee262f0683b3d668e41835f881229c2c5b015fd3fa677a6ec5b889b"
+  },
+  {
+    "chemin": "js/data-loader.js",
+    "octets": 226,
+    "sha256": "dfc4021801dffa10faf73a2e6c4fc5cb20511e86dbf700303ee628ae45f29560"
+  },
+  {
+    "chemin": "js/install.js",
+    "octets": 1095,
+    "sha256": "1839cb82972dcf8b5c865458a8e039c2ef05f5a17a856df23b8d38b6cfcacb20"
+  },
+  {
+    "chemin": "js/progress.js",
+    "octets": 1486,
+    "sha256": "0947f7d1ef52aba8431405646d302f1270c80c8b9df48694cb8c46b3d4233e3e"
+  },
+  {
+    "chemin": "js/ui.js",
+    "octets": 636,
+    "sha256": "09c57c90e533c01526d665f46aa2d1b372fdb28053ada83c56e3d16c403a6096"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/css/styles.css",
+    "octets": 4349,
+    "sha256": "fe1e1ba4e652e44c71743cbb596a2c16cd48418c118cf74c4e8e54fac31f914d"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/data/projets.json",
+    "octets": 3897,
+    "sha256": "9cf01916abbf187abd7cefbcf952a90869e480534bc1bc61a75720ac586a5e8f"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/data/pwa-content-inventory.json",
+    "octets": 4026,
+    "sha256": "89795dbf07969d08b88ffa0c48f66b7ea508b27056d3e4d3c04833786ebba402"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/index.html",
+    "octets": 6185,
+    "sha256": "e6ead7deb7e2c8be184809019b4fd9113d9d240a3aa92cca687b951aea6a4a75"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/js/app.js",
+    "octets": 8677,
+    "sha256": "fe5e6979d5697ea30092cd0bc423685860a4de71a78b760e392068879ac70a29"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/preparation-pwa.html",
+    "octets": 10321,
+    "sha256": "f2dfc50f23146c7716ab52dcea8316f591062fe5f7c49d90865aa25756917fb1"
+  },
+  {
+    "chemin": "laboratoire-seance-19-v2/preuve-19-json-pwa.md",
+    "octets": 1567,
+    "sha256": "dd46039e312f6b1efacafeabfc1a231c931e100253390c6fe0c98b2b3b39657e"
+  },
+  {
+    "chemin": "manifest.webmanifest",
+    "octets": 902,
+    "sha256": "b4d1b327a18ecb0783e23a0d41bc6d895692d6e74d220c2f82f6d07fea814adf"
+  },
+  {
+    "chemin": "offline.html",
+    "octets": 819,
+    "sha256": "90cf5095317a731466f7e234f79b0d1abd533c1d1d8172015fd98008c7bb931b"
+  },
+  {
+    "chemin": "preuve-20-paquet-deployable.md",
+    "octets": 1422,
+    "sha256": "a9282e56fbb118e43edade2086bc3f999e7ef14ac0bc3f926e17882cfa3eb984"
+  },
+  {
+    "chemin": "RAPPORT-INTEGRATION-SEANCE-20-CLOTURE-2026-08-08.md",
+    "octets": 1933,
+    "sha256": "a376284b33187c21d440f85e6235351a77e3fc84fef8fa1334fb2130f7d8fa76"
+  },
+  {
+    "chemin": "README.md",
+    "octets": 2578,
+    "sha256": "b76d049385370c3605ef1bc87e2e373e11cf3ba162fe25d9e9c2952a179ed7ee"
+  },
+  {
+    "chemin": "seance-20.html",
+    "octets": 4830,
+    "sha256": "975659869062ac59c5c9f84fa4758b4696ea0bb3c23ca16ab0b44d69e8a43a9b"
+  },
+  {
+    "chemin": "service-worker.js",
+    "octets": 1995,
+    "sha256": "810ad9897203758f30cf4230e5033118298fd9098d22d265ebea8d99fcf0f341"
+  },
+  {
+    "chemin": "supports/seance-20/AGENTS.md",
+    "octets": 6780,
+    "sha256": "c371feabc77fb7733a97e54a24f53f552b9cf97ba6a9e3af47c8cd56648905dc"
+  },
+  {
+    "chemin": "supports/seance-20/guide/assets/app.js",
+    "octets": 22113,
+    "sha256": "5915a4de7a9efaf887022267012517c0ce67102ae12bccecba341049baa96bfe"
+  },
+  {
+    "chemin": "supports/seance-20/guide/assets/logo-LN-IA.png",
+    "octets": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "chemin": "supports/seance-20/guide/assets/navigation.css",
+    "octets": 2347,
+    "sha256": "76cf8b51e34452f774a04b22012675bf53ef5e2a687abba6599957b44770ab37"
+  },
+  {
+    "chemin": "supports/seance-20/guide/assets/styles.css",
+    "octets": 6978,
+    "sha256": "a97ffd3b52e22b08bfae276d44ec9576daa9fbc8a1ed2d0acf4161527f51b0bb"
+  },
+  {
+    "chemin": "supports/seance-20/guide/index.html",
+    "octets": 1254,
+    "sha256": "8a625791ab9fcd33173fd9ede3d984322fd0a1a0be0ca9911b26fde3cdff0a53"
+  },
+  {
+    "chemin": "supports/seance-20/guide/RAPPORT-APRES-ACTION.md",
+    "octets": 4003,
+    "sha256": "8944f69956968d512415e639ebfbe8172bba94b896807d15039dee228fd7a03d"
+  },
+  {
+    "chemin": "supports/seance-20/guide/README.md",
+    "octets": 2637,
+    "sha256": "997c7798b6f33c9346143051658106251623ecf04b8142eafaf303cf471fbba2"
+  },
+  {
+    "chemin": "supports/seance-20/guide-concepts-web-pwa.pdf",
+    "octets": 1243906,
+    "sha256": "7cea7ab91bf55364ea120bb8f6c4577834a865d1c5e6231abbba39bfc0b81b74"
+  },
+  {
+    "chemin": "supports/seance-20/INSTRUCTIONS-ATELIER-S20.md",
+    "octets": 11483,
+    "sha256": "cff48e464f84019dfa4cbea8db9ca0319eae71db538e85071af83a1bfddfa566"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/assets/logo-LN-IA.png",
+    "octets": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/enhancements.css",
+    "octets": 863,
+    "sha256": "2041587ac913c6cd28a3e8516d492cd9fab26bfe7a43327e4c6ca01d80911a34"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/index.html",
+    "octets": 528029,
+    "sha256": "e60a87bb136160de94dc4fbff7e99f1980b5fccb954adf64979d0162e778fe01"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/presentation.js",
+    "octets": 1112,
+    "sha256": "a94f197333f8b8f94f41aaa3e492341deca099df45efb2e3978ae93eeb3e9cf2"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/RAPPORT-APRES-ACTION.md",
+    "octets": 1588,
+    "sha256": "9e2023ebf0bac13c2315b7ef62d2cdf95e0d9b30eb144891c9bf974c84ad8c4e"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/README.md",
+    "octets": 1239,
+    "sha256": "3e5f817d1a0de6b22f579630dff0ca5b3e7a9f12a191bea368bf3eed46ef49a6"
+  },
+  {
+    "chemin": "supports/seance-20/presentation/styles.css",
+    "octets": 6081,
+    "sha256": "50b9174b91cfc61c07116581956b1a45ce8a4aabd75749dfc5171bdfecc9b72a"
+  },
+  {
+    "chemin": "supports/seance-20/presentation-S20.pdf",
+    "octets": 29678380,
+    "sha256": "214d2b530fc250d971b204ec90d23f69dc3f3a510d5b4d0fa2cb31bcf985fd6a"
+  },
+  {
+    "chemin": "supports/seance-20/PROMPT-MAITRE-PRODUCTION-S20.md",
+    "octets": 8570,
+    "sha256": "a6f4f06653ffead0b19ac3312be427b3d57e5fb03d8d8c582a60f19520aa8e79"
+  },
+  {
+    "chemin": "tests/CHECKLIST-FONDATION.md",
+    "octets": 902,
+    "sha256": "246e201a2c1c90483bee3c961149d0ce43b7fcc7b12d6c974d8f41724de7b5d6"
+  },
+  {
+    "chemin": "tests/CHECKLIST-RECETTE-PWA.md",
+    "octets": 752,
+    "sha256": "f4d095488e81386628bfc77cae4bfa9e430bd434320434e1a502eeea632a9e1b"
+  },
+  {
+    "chemin": "tools/build.mjs",
+    "octets": 3594,
+    "sha256": "80c0567d5ef628c2cdbafa754653c474f53f63dd72c3d47506970761b073d2b8"
+  },
+  {
+    "chemin": "tools/check-links-ui.mjs",
+    "octets": 5616,
+    "sha256": "f177ab85389637305be20af5a5c628ba93f27256f240bbe60604cbdcbe604eb7"
+  }
+]

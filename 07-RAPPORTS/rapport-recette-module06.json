@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "environnement": "Chrome headless local ; données de test en contextes éphémères",
+  "controles": [
+    {
+      "test": "provenance",
+      "statut": "RÉUSSI",
+      "detail": "Cinq copies historiques identiques aux sources ; quatre dates communes conformes."
+    },
+    {
+      "test": "liens locaux",
+      "statut": "RÉUSSI",
+      "detail": "140 références locales des six pages contrôlées."
+    },
+    {
+      "test": "adaptation pédagogique",
+      "statut": "RÉUSSI",
+      "detail": "Trois contenus complets, validations historiques séparées, reprise du dépôt S22 en S23."
+    },
+    {
+      "test": "pages bureau/mobile",
+      "statut": "RÉUSSI",
+      "detail": "Six pages chargées sur 1440 px et 390 px sans débordement horizontal."
+    },
+    {
+      "test": "sélecteur et conservation",
+      "statut": "RÉUSSI",
+      "detail": "Quatre séances, 17 messages, cinq modèles visibles par séance ; brouillons S22/S23 conservés séparément après navigation et rechargement."
+    },
+    {
+      "test": "composition et exports",
+      "statut": "RÉUSSI",
+      "detail": "Champs manquants signalés, paramètres appliqués, version conservée, JSON et TXT téléchargés ; lien privé du groupe exclu du JSON."
+    },
+    {
+      "test": "imports et rendu",
+      "statut": "RÉUSSI",
+      "detail": "Import invalide et mauvaise séance rejetés ; import valide rendu comme texte, sans exécution HTML."
+    },
+    {
+      "test": "stockage refusé",
+      "statut": "RÉUSSI",
+      "detail": "Studio fonctionnel et indication de sauvegarde JSON lorsque localStorage est refusé."
+    },
+    {
+      "test": "ouverture locale",
+      "statut": "RÉUSSI",
+      "detail": "Studio et sélecteur opérationnels en file:// sans serveur ni installation."
+    },
+    {
+      "test": "JavaScript navigateur",
+      "statut": "RÉUSSI",
+      "detail": "Aucune erreur JavaScript non gérée pendant la recette."
+    }
+  ],
+  "limites": [
+    "Aucun envoi WhatsApp",
+    "Aucun accès distant ou replay réel vérifié",
+    "Validation pédagogique à effectuer par le pilote"
+  ]
+}

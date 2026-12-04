@@ -1,0 +1,29 @@
+.prompt-card pre {
+  max-height: 25rem;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+.resource-links {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(7, 28, 58, .94);
+  color: white;
+}
+
+.resource-links h3 {
+  margin-top: 0;
+  color: var(--gold-soft);
+}
+
+.resource-links p {
+  color: #c5d7ec;
+}
+
+.resource-links .proof-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}

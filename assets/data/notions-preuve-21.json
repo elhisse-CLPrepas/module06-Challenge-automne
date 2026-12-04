@@ -1,0 +1,42 @@
+[
+  {
+    "terme": "Lecture seule",
+    "definition": "Observer un projet et produire un diagnostic sans modifier ses fichiers.",
+    "preuve_attendue": "Inventaire daté et limites de l’analyse clairement indiquées."
+  },
+  {
+    "terme": "Arborescence",
+    "definition": "Organisation hiérarchique des dossiers et des fichiers d’un projet.",
+    "preuve_attendue": "Arbre lisible où chaque dossier possède une fonction."
+  },
+  {
+    "terme": "Convention de nommage",
+    "definition": "Règles communes utilisées pour nommer les fichiers, versions et statuts.",
+    "preuve_attendue": "Règle explicite et exemples avant/après."
+  },
+  {
+    "terme": "Chemin relatif",
+    "definition": "Adresse calculée depuis l’emplacement du fichier courant, sans dépendre d’un disque précis.",
+    "preuve_attendue": "Navigation locale fonctionnelle après déplacement contrôlé du projet."
+  },
+  {
+    "terme": "Réversibilité",
+    "definition": "Capacité à revenir à l’état précédent après une opération autorisée.",
+    "preuve_attendue": "Sauvegarde, journal des changements et plan de retour arrière."
+  },
+  {
+    "terme": "Traçabilité",
+    "definition": "Lien vérifiable entre une décision, une action réelle et son résultat.",
+    "preuve_attendue": "Journal daté distinguant prévu, exécuté, testé et validé."
+  },
+  {
+    "terme": "Donnée sensible",
+    "definition": "Information privée, personnelle ou secrète qui ne doit pas être exposée.",
+    "preuve_attendue": "Signalement de l’emplacement sans reproduction de la donnée."
+  },
+  {
+    "terme": "Validation humaine",
+    "definition": "Décision explicite du pilote avant toute modification substantielle ou publication.",
+    "preuve_attendue": "Statut et décision renseignés sans ambiguïté."
+  }
+]

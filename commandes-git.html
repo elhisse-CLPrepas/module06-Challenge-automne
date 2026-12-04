@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Page pédagogique des commandes Git du Module 06 LN-IA.">
+  <meta name="theme-color" content="#06142f">
+  <title>Commandes Git — Exemple guidé | LN-IA</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+<!-- LNIA-AUTHOR-HEAD -->
+<meta name="author" content="Prof. Abderrahman EL HISSE">
+
+<link rel="author" href="05-AUTEUR-LN-IA/index.html">
+<link rel="stylesheet" href="assets/css/auteur-footer.css">
+<script type="application/ld+json" id="lnia-author-schema">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person", "name": "Abderrahman EL HISSE", "honorificPrefix": "Prof.", "jobTitle": "Professeur agrégé de Physique · Coach certifié", "url": "https://elhisse-clprepas.github.io/auteur-ln-ia/", "image": "https://clprepas.com/atelier-module06-ln-ia/05-AUTEUR-LN-IA/assets/prof-el-hisse.png", "sameAs": ["https://clprepas.com/auteur/", "https://www.linkedin.com/in/abderrahman-el-hisse-556b693b5/", "https://www.facebook.com/abdou.elhisse/"], "affiliation": {"@type": "Organization", "name": "LAB-NUMÉRIQUE-IA"}}, {"@type": "WebPage", "name": "Commandes Git — Exemple guidé | LN-IA", "inLanguage": "fr", "author": {"@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person"}, "url": "https://clprepas.com/atelier-module06-ln-ia/commandes-git.html"}]}</script>
+<link rel="canonical" href="https://clprepas.com/atelier-module06-ln-ia/commandes-git.html">
+<!-- /LNIA-AUTHOR-HEAD -->
+</head>
+<body class="git-page">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Retour à la séance 21"><img src="logo-LN-IA.png" alt="Logo LN-IA"></a>
+    <nav aria-label="Navigation secondaire"><a href="index.html">← Séance 21</a><a href="#securite">Sécurité</a><a href="#commandes">Commandes</a></nav>
+  </header>
+  <main id="contenu">
+    <section class="page-hero section-dark">
+      <div class="shell reveal"><p class="eyebrow">Module 06 · Introduction guidée</p><h1>Git : la mémoire locale du projet.</h1><p class="lead">Observer, sélectionner et enregistrer après contrôle — sans automatiser le distant.</p></div>
+    </section>
+    <section class="section shell" id="securite">
+      <div class="callout reveal"><strong>Point d’arrêt.</strong><p>Exécuter depuis la racine de la copie candidate. Ne jamais initialiser Git dans la source protégée. L’ajout d’un remote et le push ne font pas partie de cette démonstration.</p></div>
+      <div class="git-flow">
+        <article class="git-step reveal"><span>01</span><h2>Vérifier</h2><p>Confirmer que Git est disponible.</p><pre><code>git --version</code></pre><button class="copy-button" data-copy="git --version">Copier</button></article>
+        <article class="git-step reveal"><span>02</span><h2>Initialiser localement</h2><p>Créer la mémoire locale, puis observer.</p><pre><code>git init
+git status</code></pre><button class="copy-button" data-copy="git init&#10;git status">Copier</button></article>
+        <article class="git-step reveal"><span>03</span><h2>Sélectionner</h2><p>Ajouter seulement les fichiers relus.</p><pre><code>git add README.md
+git add AGENTS.md
+git add .gitignore
+git status --short
+git diff --cached</code></pre><button class="copy-button" data-copy="git add README.md&#10;git add AGENTS.md&#10;git add .gitignore&#10;git status --short&#10;git diff --cached">Copier</button></article>
+        <article class="git-step reveal"><span>04</span><h2>Enregistrer après accord</h2><p>Le message explique l’action réalisée.</p><pre><code>git commit -m "Initialiser la documentation du projet"
+git log --oneline --decorate -n 5</code></pre><button class="copy-button" data-copy="git commit -m &quot;Initialiser la documentation du projet&quot;&#10;git log --oneline --decorate -n 5">Copier</button></article>
+        <article class="git-step reveal"><span>05</span><h2>Vérifier le distant</h2><p>Aucune sortie signifie qu’aucun remote n’est configuré.</p><pre><code>git remote -v</code></pre><button class="copy-button" data-copy="git remote -v">Copier</button></article>
+      </div>
+    </section>
+    <section class="section section-soft" id="commandes">
+      <div class="shell compare-grid reveal"><div><p class="eyebrow">À retenir</p><h2>Git local n’est pas GitHub.</h2></div><div class="compare-card"><strong>Git</strong><p>Suit les changements et conserve un historique local.</p></div><div class="compare-card"><strong>GitHub</strong><p>Peut héberger une copie distante après décision humaine.</p></div></div>
+    </section>
+  </main>
+  <footer><div class="shell footer-grid"><img src="logo-LN-IA.png" alt="LN-IA"><p>Commandes issues de l’exemple guidé du Module 06.</p><a href="index.html">Retour à la présentation</a></div>
+<!-- LNIA-AUTHOR-START -->
+<section id="lnia-author" class="lnia-author-card" aria-labelledby="lnia-author-title">
+ <a class="lnia-author-portrait" href="05-AUTEUR-LN-IA/index.html" rel="author"><img src="05-AUTEUR-LN-IA/assets/prof-el-hisse.png" alt="Portrait du Prof. Abderrahman EL HISSE, auteur et pilote pédagogique LN-IA" width="112" height="112" loading="lazy" decoding="sync"></a>
+ <div class="lnia-author-copy"><p class="lnia-author-eyebrow">L’AUTEUR · LE PILOTAGE PÉDAGOGIQUE</p><h2 id="lnia-author-title"><a href="05-AUTEUR-LN-IA/index.html" rel="author">Prof. Abderrahman EL HISSE</a></h2><p class="lnia-author-role">Professeur agrégé de Physique · Coach certifié</p><p>Auteur et pilote pédagogique du Challenge 100 Jours LN-IA. Une pédagogie qui associe rigueur scientifique, pratique numérique et contrôle humain.</p><nav aria-label="En savoir plus sur l’auteur"><a class="lnia-author-button" href="05-AUTEUR-LN-IA/index.html" rel="author">Découvrir l’auteur et son parcours</a><a href="mailto:elhisse@clprepas.com">Contacter l’auteur</a></nav></div>
+ <a class="lnia-author-logo" href="05-AUTEUR-LN-IA/index.html"><img src="05-AUTEUR-LN-IA/assets/logo-LN-IA.png" alt="LAB-NUMÉRIQUE-IA — LN-IA" width="160" height="80" loading="lazy"></a>
+</section>
+<!-- LNIA-AUTHOR-END -->
+</footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#06142f"><title>Séance 22 — Manipuler dans l’atelier VS Code/Codex · Module 06 · LN-IA</title><link rel="stylesheet" href="assets/css/styles.css"><link rel="stylesheet" href="assets/css/module06.css">
+<!-- LNIA-AUTHOR-HEAD -->
+<meta name="author" content="Prof. Abderrahman EL HISSE">
+<meta name="description" content="Séance 22 — Manipuler dans l’atelier VS Code/Codex · Module 06 · LN-IA. Ressource pédagogique du Challenge 100 Jours, avec le Prof. Abderrahman EL HISSE et LAB-NUMÉRIQUE-IA.">
+<link rel="author" href="05-AUTEUR-LN-IA/index.html">
+<link rel="stylesheet" href="assets/css/auteur-footer.css">
+<script type="application/ld+json" id="lnia-author-schema">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person", "name": "Abderrahman EL HISSE", "honorificPrefix": "Prof.", "jobTitle": "Professeur agrégé de Physique · Coach certifié", "url": "https://elhisse-clprepas.github.io/auteur-ln-ia/", "image": "https://clprepas.com/atelier-module06-ln-ia/05-AUTEUR-LN-IA/assets/prof-el-hisse.png", "sameAs": ["https://clprepas.com/auteur/", "https://www.linkedin.com/in/abderrahman-el-hisse-556b693b5/", "https://www.facebook.com/abdou.elhisse/"], "affiliation": {"@type": "Organization", "name": "LAB-NUMÉRIQUE-IA"}}, {"@type": "WebPage", "name": "Séance 22 — Manipuler dans l’atelier VS Code/Codex · Module 06 · LN-IA", "inLanguage": "fr", "author": {"@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person"}, "url": "https://clprepas.com/atelier-module06-ln-ia/seance-22.html"}]}</script>
+<link rel="canonical" href="https://clprepas.com/atelier-module06-ln-ia/seance-22.html">
+<!-- /LNIA-AUTHOR-HEAD -->
+</head>
+<body class="module-page"><a class="skip-link" href="#contenu">Aller au contenu</a><header class="module-nav"><a class="module-brand" href="parcours-module06.html"><img src="logo-LN-IA.png" alt="LN-IA — parcours du Module 06"></a><nav aria-label="Séances du Module 06"><a href="index.html#parcours">S21</a><a href="seance-22.html">S22</a><a href="seance-23.html">S23</a><a href="seance-24.html">S24</a><a href="03-MESSAGES-WhatsApp/index.html">Messages</a></nav></header><main id="contenu"><section class="section-dark module-hero"><div class="shell"><p class="eyebrow">Challenge 100 Jours · Relance automne 2026</p><h1>S22 · Manipuler dans l’atelier VS Code/Codex</h1><p><time datetime="2026-12-07">Lundi 7 décembre 2026</time> · 90 à 120 minutes · Horaire à préciser</p><p class="lead">Conduire une amélioration documentaire limitée, la tester, relire le diff et préparer un commit local contrôlé.</p><div class="hero-actions"><a class="button button-primary" href="#atelier">Commencer l’atelier</a><a class="button button-ghost" href="03-MESSAGES-WhatsApp/index.html">Messages des quatre séances</a></div></div></section>
+<div class="shell module-layout"><aside class="module-toc"><h2>Dans cette séance</h2><a href="#preparer">Préparer</a><a href="#partie-1">Manipuler dans l’atelier VS Code/Codex</a><a href="#partie-2">1. Intention</a><a href="#partie-3">2. Objectifs observables</a><a href="#partie-4">3. Rôles</a><a href="#partie-5">4. Message d’ouverture</a><a href="#partie-6">5. Déroulé conseillé</a><a href="#partie-7">6. Démonstration</a><a href="#partie-8">7. Anatomie d’une bonne demande</a><a href="#partie-9">8. `AGENTS.md` pour le Module 06</a><a href="#partie-10">9. Git local dans l’atelier</a><a href="#partie-11">10. Erreurs fréquentes</a><a href="#partie-12">11. Contrôle de fin</a><a href="#partie-13">12. Scénario de continuité en cas de difficulté technique</a><a href="#partie-14">14. Préparation de la séance 23</a><a href="#ressources">Documents et preuve</a></aside><div class="module-content"><section id="preparer"><h2>Préparer et conserver la continuité</h2><p>La même copie et les trois pièces S21 ; VS Code et le README du projet. Reprendre le dépôt existant.</p><p class="notice">Les contenus du challenge d’été ont été adaptés au calendrier d’automne. Leurs validations et résultats historiques ne valent pas validation de décembre. Le même projet accompagne S21 à S24.</p><h3>Résultat à montrer</h3><p>Montrer la racine, le prompt cadré, le diff, le résultat réel du test et le commit local ou sa cause de non-réalisation.</p></section><article id="atelier"><p class="notice">Adaptation d’automne — Lundi 7 décembre 2026. Source d’été conservée séparément ; ses validations et observations ne valent pas validation de cette relance.</p>
+<h3 id="partie-1">Manipuler dans l’atelier VS Code/Codex</h3>
+<p><strong>Version :</strong> V1 <strong>Statut de l’adaptation d’automne :</strong> V2 — À VALIDER <strong>Durée :</strong> 90 à 120 minutes <strong>Projet de démonstration :</strong> copie du projet Module 05 ; PWA seulement si applicable, fonctionnement à vérifier</p>
+<h3 id="partie-2">1. Intention</h3>
+<p>Transformer VS Code et Codex en atelier de production piloté. Le candidat doit savoir ce que l’outil lit, ce qu’il propose, ce qu’il modifie et comment vérifier le résultat. La séance introduit également les premiers repères de Git, sans créer de dépôt distant.</p>
+<p>La séance part de l’organisation préparée pendant la séance 21. Elle ne reconstruit pas l’arborescence : elle apprend à travailler dans cette arborescence selon une action limitée, observable et réversible.</p>
+<h4 id="sous-partie-17">Entrée pédagogique attendue</h4>
+<pre><code>copie-travail-module06/
+├── 06-workflows/
+│   ├── arborescence-projet.md
+│   └── convention-nommage.md
+├── 07-portfolio/
+│   └── preuve-21-organisation.md
+└── application PWA du Module 05</code></pre>
+<p>Avant la démonstration :</p>
+<pre><code>[ ] la copie de travail, et non le dossier source, est ouverte dans VS Code
+[ ] le serveur HTTP local est actif si nécessaire au projet
+[ ] le projet de la copie a été testé ; résultat réel à noter
+[ ] les fichiers autorisés et protégés sont annoncés
+[ ] aucune installation d’extension n’est nécessaire pendant la séance</code></pre>
+<h3 id="partie-3">2. Objectifs observables</h3>
+<p>Le candidat peut :</p>
+<ul><li>ouvrir la racine correcte du projet ;</li><li>utiliser l’explorateur, la recherche, l’aperçu Markdown et le terminal ;</li><li>donner à Codex un objectif, un contexte, des contraintes et un critère de fin ;</li><li>demander un plan avant une tâche complexe ;</li><li>lire les fichiers modifiés ;</li><li>exécuter ou noter les tests ;</li><li>lire <code>git status</code>, <code>git diff</code> et <code>git diff --staged</code> ;</li><li>créer un commit local limité qu’il peut expliquer ;</li><li>produire un rapport après action ;</li><li>expliquer le rôle d’un fichier <code>AGENTS.md</code> lorsqu’il est utilisé.</li></ul>
+<h3 id="partie-4">3. Rôles</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">Élément</th><th scope="col">Rôle</th><th scope="col">Ne garantit pas</th></tr></thead><tbody><tr><td>VS Code</td><td>Afficher, rechercher et modifier les fichiers</td><td>La qualité du contenu</td></tr><tr><td>Terminal</td><td>Exécuter des commandes visibles</td><td>L’absence de risque</td></tr><tr><td>Codex</td><td>Inspecter, proposer, modifier et tester dans les permissions accordées</td><td>La validation métier ou humaine</td></tr><tr><td><code>AGENTS.md</code></td><td>Donner des règles durables adaptées au dépôt</td><td>Le remplacement de la relecture</td></tr><tr><td>Git</td><td>Suivre localement les changements et construire un historique</td><td>Une sauvegarde complète de tous les fichiers</td></tr><tr><td>GitHub</td><td>Héberger un dépôt distant et faciliter le suivi ou la collaboration</td><td>La validation du contenu ou l’autorisation de publication</td></tr></tbody></table></div>
+<h3 id="partie-5">4. Message d’ouverture</h3>
+<pre><code>VS Code est l’espace de travail.
+Codex est l’assistant de production.
+Git conserve l’historique local du projet.
+GitHub peut héberger une copie distante contrôlée.
+Le candidat définit le résultat attendu.
+Le contrôle transforme une proposition en livrable.</code></pre>
+<h3 id="partie-6">5. Déroulé conseillé</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">Temps</th><th scope="col">Activité</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>0–10 min</td><td>Vérifier le dossier support</td><td>Bonne racine ouverte</td></tr><tr><td>10–25 min</td><td>Relire l’arborescence de la séance 21 et explorer VS Code</td><td>Repères visibles</td></tr><tr><td>25–40 min</td><td>Lire la copie pédagogique avec Codex</td><td>Résumé factuel sans modification</td></tr><tr><td>40–55 min</td><td>Construire une demande complète</td><td>Prompt cadré</td></tr><tr><td>55–80 min</td><td>Réaliser une modification limitée</td><td>Diff compréhensible</td></tr><tr><td>80–95 min</td><td>Tester et relire</td><td>Résultats observés</td></tr><tr><td>95–105 min</td><td>Mettre à jour le journal</td><td>Décision tracée</td></tr><tr><td>105–120 min</td><td>Produire la preuve</td><td>Preuve 22 prête</td></tr></tbody></table></div>
+<h3 id="partie-7">6. Démonstration</h3>
+<p>Mission proposée pour la relance d’automne : améliorer le <code>README.md</code> de la copie pédagogique sans modifier le code, les données, les images, le manifeste ni le service worker du Module 05.</p>
+<p>Périmètre de la démonstration :</p>
+<pre><code>Fichier autorisé : README.md de la copie pédagogique
+Fichiers protégés : index.html, offline.html, seance-20.html,
+                     manifest.webmanifest, service-worker.js,
+                     assets/, css/, data/, js/, supports/, tests/
+Test avant modification : ouvrir le projet web par serveur HTTP local, si applicable
+Test après modification : recharger le projet web si applicable et vérifier les liens du README
+Action distante et push : interdits pendant cette démonstration
+Commit local : autorisé seulement après test, relecture du diff et accord du formateur</code></pre>
+<p>Prompt de démonstration :</p>
+<pre><code>Objectif : clarifier le README de ce projet.
+Contexte : travailler uniquement dans la copie pédagogique issue de la séance 21. Lire son arborescence, son README et les fichiers principaux.
+Contraintes : modifier uniquement README.md ; ne modifier aucun code, donnée, image, manifeste ou service worker ; ne rien publier, déplacer ni supprimer.
+Fini lorsque : le README explique fidèlement l’objectif, la structure, le lancement HTTP local, les tests réellement disponibles et les limites du projet.
+
+Commence par un diagnostic et un plan. Attends mon accord avant modification.</code></pre>
+<p>Après accord :</p>
+<ol><li>appliquer un changement limité ;</li><li>lire le fichier modifié ;</li><li>afficher le résumé du diff ;</li><li>vérifier les liens et commandes ;</li><li>préparer puis relire le diff indexé ;</li><li>créer un commit local limité si le formateur l’autorise ;</li><li>produire le rapport après action.</li></ol>
+<p>Point d’arrêt obligatoire : si Codex propose de toucher un fichier autre que <code>README.md</code>, le candidat refuse l’action et demande un plan corrigé.</p>
+<h3 id="partie-8">7. Anatomie d’une bonne demande</h3>
+<pre><code>OBJECTIF
+Ce que je veux obtenir.
+
+CONTEXTE
+Les fichiers, exemples et contraintes du projet.
+
+CONTRAINTES
+Ce qui doit être conservé, interdit ou contrôlé.
+
+FINI LORSQUE
+Les critères vérifiables de réussite.</code></pre>
+<h3 id="partie-9">8. <code>AGENTS.md</code> pour le Module 06</h3>
+<p>Le fichier peut préciser :</p>
+<ul><li>le rôle du projet ;</li><li>les dossiers importants ;</li><li>les commandes de test ;</li><li>les conventions de nommage ;</li><li>les fichiers protégés ;</li><li>les actions distantes interdites ;</li><li>les critères de fin.</li></ul>
+<p>Le fichier doit rester court et exact. Une règle vague n’aide pas le candidat.</p>
+<h3 id="partie-10">9. Git local dans l’atelier</h3>
+<p>Si Git est installé :</p>
+<pre><code>git --version
+git status
+git diff -- README.md</code></pre>
+<p>Si aucun dépôt n’existe, le candidat n’exécute <code>git init</code> qu’après confirmation de la racine et contrôle d’un éventuel dépôt parent.</p>
+<p>Après validation de la modification :</p>
+<pre><code>git add README.md
+git status --short
+git diff --staged
+git commit -m &quot;docs: clarifier la présentation du projet&quot;
+git log --oneline -n 3
+git status</code></pre>
+<p>Le candidat note les résultats observés et explique le commit. Aucun remote, push ou dépôt GitHub n’est requis pour réussir la séance 22.</p>
+<h3 id="partie-11">10. Erreurs fréquentes</h3>
+<ul><li>ouvrir un sous-dossier au lieu de la racine ;</li><li>demander « améliore tout » sans critère ;</li><li>laisser l’outil inventer le contenu métier ;</li><li>accepter un changement sans lire le diff ;</li><li>déclarer un test réussi sans résultat ;</li><li>donner trop de permissions ;</li><li>exécuter deux assistants sur les mêmes fichiers en même temps ;</li><li>transformer <code>AGENTS.md</code> en document trop long.</li></ul>
+<h3 id="partie-12">11. Contrôle de fin</h3>
+<p>Le candidat doit montrer :</p>
+<ul><li>la racine ouverte ;</li><li>le prompt cadré ;</li><li>le plan proposé ;</li><li>le changement limité ;</li><li>le contrôle du fichier ou du diff ;</li><li>le résultat du test ;</li><li>le diff indexé relu ;</li><li>le commit local ou le statut <code>NON TESTÉ</code> avec sa cause ;</li><li>le journal de décisions ;</li><li>la preuve 22.</li></ul>
+<p>Le fonctionnement de la PWA avant et après la modification documentaire doit être renseigné comme <code>RÉUSSI</code>, <code>ÉCHEC</code> ou <code>NON TESTÉ</code>. Un simple affichage sans observation ne suffit pas à déclarer le test réussi.</p>
+<h3 id="partie-13">12. Scénario de continuité en cas de difficulté technique</h3>
+<p>Si Codex ou sa WebView ne démarre pas :</p>
+<ol><li>conserver la copie et ne modifier aucun fichier dans l’urgence ;</li><li>montrer le prompt et le plan préparés ;</li><li>réaliser manuellement la lecture du README dans VS Code ;</li><li>consigner le test comme <code>NON EXÉCUTÉ AVEC CODEX</code> ;</li><li>poursuivre la démonstration du cycle de contrôle sans inventer de résultat.</li></ol>
+<p>Ce scénario maintient l’objectif pédagogique même si l’assistant est momentanément indisponible.</p>
+<h3 id="partie-14">14. Préparation de la séance 23</h3>
+<p>Partir du dépôt local contrôlé pendant la séance 22. Vérifier l’absence de secrets et de données personnelles. La séance 23 poursuivra cet historique ; remote, push et vérification distante ne seront réalisés que dans le périmètre autorisé.</p></article><section id="ressources"><h2>Livrables et documents</h2><pre><code>06-workflows/dossier-atelier-vscode-codex.md
+06-workflows/journal-decisions.md
+07-portfolio/preuve-22-atelier-numerique.md</code></pre><ul><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md">01-support-formateur-seance-22-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/02-fiche-candidat-seance-22-v1-a-valider.md">02-fiche-candidat-seance-22-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/03-prompts-candidats-seance-22-v1-a-valider.md">03-prompts-candidats-seance-22-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/04-checklist-controle-seance-22-v1-a-valider.md">04-checklist-controle-seance-22-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/05-modele-preuve-22-atelier-numerique-v1-a-valider.md">05-modele-preuve-22-atelier-numerique-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/06-memento-utilisation-guide-git-pratique-seance-22-v1-a-valider.md">06-memento-utilisation-guide-git-pratique-seance-22-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-22-v1-a-valider/README.md">README</a></li></ul><p><a href="commandes-git.html">Repères Git</a> · <a href="02-GUIDES/guide-securite-avant-git-github-v1-a-valider.md">Guide de sécurité</a> · <a href="references-ete/module06/README.md">Provenance des sources d’été</a></p></section><nav class="hero-actions" aria-label="Continuité entre les séances"><a class="button" href="index.html#parcours">← S21</a><a class="button" href="seance-23.html">S23 →</a></nav></div></div></main><footer><div class="shell">LAB-NUMÉRIQUE-IA · Prof. Abderrahman EL HISSE · Adaptation d’automne V2 — À VALIDER<br><a href="parcours-module06.html">Parcours des quatre séances</a> · <a href="03-MESSAGES-WhatsApp/index.html">Studio Messages commun</a> · <a href="SYNCHRONISATION.md">Sources et mise à jour</a></div>
+<!-- LNIA-AUTHOR-START -->
+<section id="lnia-author" class="lnia-author-card" aria-labelledby="lnia-author-title">
+ <a class="lnia-author-portrait" href="05-AUTEUR-LN-IA/index.html" rel="author"><img src="05-AUTEUR-LN-IA/assets/prof-el-hisse.png" alt="Portrait du Prof. Abderrahman EL HISSE, auteur et pilote pédagogique LN-IA" width="112" height="112" loading="lazy" decoding="sync"></a>
+ <div class="lnia-author-copy"><p class="lnia-author-eyebrow">L’AUTEUR · LE PILOTAGE PÉDAGOGIQUE</p><h2 id="lnia-author-title"><a href="05-AUTEUR-LN-IA/index.html" rel="author">Prof. Abderrahman EL HISSE</a></h2><p class="lnia-author-role">Professeur agrégé de Physique · Coach certifié</p><p>Auteur et pilote pédagogique du Challenge 100 Jours LN-IA. Une pédagogie qui associe rigueur scientifique, pratique numérique et contrôle humain.</p><nav aria-label="En savoir plus sur l’auteur"><a class="lnia-author-button" href="05-AUTEUR-LN-IA/index.html" rel="author">Découvrir l’auteur et son parcours</a><a href="mailto:elhisse@clprepas.com">Contacter l’auteur</a></nav></div>
+ <a class="lnia-author-logo" href="05-AUTEUR-LN-IA/index.html"><img src="05-AUTEUR-LN-IA/assets/logo-LN-IA.png" alt="LAB-NUMÉRIQUE-IA — LN-IA" width="160" height="80" loading="lazy"></a>
+</section>
+<!-- LNIA-AUTHOR-END -->
+</footer><script src="assets/js/app.js"></script></body></html>

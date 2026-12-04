@@ -1,0 +1,27 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dépendances et caches reproductibles
+node_modules/
+.cache/
+dist/
+build/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.temp
+
+# Fichiers du système
+.DS_Store
+Thumbs.db
+
+# Sauvegardes locales à adapter
+*backup*
+*.bak
+
+# Ajouter uniquement les exclusions utiles au projet.

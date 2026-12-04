@@ -1,0 +1,32 @@
+[
+  {
+    "id": "21-A",
+    "titre": "Inventorier sans modifier",
+    "niveau": "Lecture seule",
+    "prompt": "Tu es assistant d’organisation numérique dans le cadre LN-IA.\nAnalyse en lecture seule le dossier [CHEMIN_DE_LA_COPIE_DE_TRAVAIL].\n\nObjectif du projet : [OBJECTIF].\nLivrable principal : [LIVRABLE].\n\nProduis :\n1. l’arborescence actuelle ;\n2. un inventaire par type et par fonction ;\n3. les noms ambigus ;\n4. les doublons possibles sans les supprimer ;\n5. les fichiers volumineux ou reproductibles ;\n6. les emplacements susceptibles de contenir des données sensibles sans afficher ces données ;\n7. les questions à me poser.\n\nNe renomme, ne déplace et ne supprime rien.\nTermine par : DIAGNOSTIC D’ORGANISATION À VALIDER."
+  },
+  {
+    "id": "21-B",
+    "titre": "Proposer une arborescence",
+    "niveau": "Proposition",
+    "prompt": "À partir de l’inventaire validé de mon projet, propose une arborescence simple.\n\nContraintes :\n- conserver les dossiers existants utiles ;\n- classer par fonction ;\n- prévoir 06-workflows et 07-portfolio ;\n- éviter les dossiers sans usage ;\n- signaler les liens qui pourraient casser après un déplacement ;\n- ne rien modifier.\n\nPour chaque dossier, explique son rôle en une phrase.\nAjoute un tableau : ancien chemin, nouveau chemin proposé, raison, risque, validation requise."
+  },
+  {
+    "id": "21-C",
+    "titre": "Construire la convention de nommage",
+    "niveau": "Proposition",
+    "prompt": "Construis une convention de nommage adaptée à mon projet [NOM_DU_PROJET].\n\nFormat de base : sujet-version-statut.extension.\nStatuts : brouillon, a-completer, a-corriger, a-valider, valide, archive.\n\nProduis :\n- les règles ;\n- dix exemples avant/après à partir de mon inventaire ;\n- les cas particuliers pour images, preuves et versions ;\n- les mots à éviter ;\n- une checklist de contrôle.\n\nNe renomme aucun fichier."
+  },
+  {
+    "id": "21-D",
+    "titre": "Appliquer les déplacements validés",
+    "niveau": "Action autorisée",
+    "prompt": "Applique uniquement les opérations explicitement validées dans le tableau ci-dessous :\n[COLLER_LES_OPERATIONS_VALIDEES]\n\nAvant l’action :\n- confirme le dossier cible ;\n- vérifie les conflits de noms ;\n- vérifie les liens relatifs concernés ;\n- propose un plan de retour arrière ;\n- arrête si une ambiguïté subsiste.\n\nAprès l’action :\n- liste les changements réels ;\n- contrôle les fichiers déplacés ;\n- vérifie les liens concernés ;\n- ne supprime aucun doublon ;\n- produis un rapport après action."
+  },
+  {
+    "id": "21-E",
+    "titre": "Produire la preuve",
+    "niveau": "Documentation",
+    "prompt": "À partir de mes notes et des résultats réellement observés, rédige preuve-21-organisation.md.\n\nInclure : objectif, état initial, inventaire, arborescence proposée, règles de nommage, actions réellement effectuées, tests, erreurs, corrections, données exclues, décision humaine et prochaine action.\n\nN’invente aucun résultat. Marque NON TESTÉ ou À COMPLÉTER si nécessaire.\nTermine par : PREUVE 21 PRÊTE POUR CONTRÔLE HUMAIN."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "2.0",
+  "publicName": "Atelier Web LN-IA — Module 05",
+  "shortName": "Atelier Web",
+  "scope": "./",
+  "status": "seance-20-phase-finale-a-valider",
+  "promise": "Du mini-site V1 à la PWA V2 : finaliser, tester, prouver et clôturer le Module 05 par une décision humaine.",
+  "duration": "2 semaines",
+  "sessions": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "governance": [
+    "L’IA propose",
+    "L’humain contrôle",
+    "L’atelier organise",
+    "Le livrable prouve"
+  ]
+}

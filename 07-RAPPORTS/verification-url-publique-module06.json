@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "publicUrl": "https://clprepas.com/atelier-module06-ln-ia/",
+  "statut": "RÉUSSI",
+  "pages_canoniques": 35,
+  "urls_sitemap": 25,
+  "controles": [
+    "Une seule URL canonique correcte par page source et construite",
+    "Sitemap XML sans doublon et cibles locales présentes",
+    "Profil auteur et projet support inclus ; studio noindex exclu"
+  ],
+  "publication": "NON EFFECTUÉE",
+  "controle_public": "NON TESTÉ"
+}

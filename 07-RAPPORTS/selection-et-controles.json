@@ -1,0 +1,214 @@
+{
+  "selection": [
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/01-support-formateur-seance-21-v1-a-valider.backup-2026-08-17.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/01-support-formateur-seance-21-v1-a-valider.backup-2026-08-17.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/01-support-formateur-seance-21-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/01-support-formateur-seance-21-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/02-fiche-candidat-seance-21-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/02-fiche-candidat-seance-21-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/03-prompts-candidats-seance-21-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/03-prompts-candidats-seance-21-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/04-checklist-controle-seance-21-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/04-checklist-controle-seance-21-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/05-modele-preuve-21-organisation-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/05-modele-preuve-21-organisation-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/README.backup-2026-08-17.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/README.backup-2026-08-17.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/README.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-21-v1-a-valider/README.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.backup-2026-08-09.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.backup-2026-08-09.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/01-support-formateur-seance-22-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/02-fiche-candidat-seance-22-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/02-fiche-candidat-seance-22-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/03-prompts-candidats-seance-22-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/03-prompts-candidats-seance-22-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/04-checklist-controle-seance-22-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/04-checklist-controle-seance-22-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/05-modele-preuve-22-atelier-numerique-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/05-modele-preuve-22-atelier-numerique-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/06-memento-utilisation-guide-git-pratique-seance-22-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/06-memento-utilisation-guide-git-pratique-seance-22-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/README.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-22-v1-a-valider/README.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/01-support-formateur-seance-23-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/01-support-formateur-seance-23-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/02-fiche-candidat-seance-23-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/02-fiche-candidat-seance-23-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/03-prompts-candidats-seance-23-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/03-prompts-candidats-seance-23-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/04-checklist-securite-git-github-seance-23-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/04-checklist-securite-git-github-seance-23-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/05-modele-preuve-23-git-github-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/05-modele-preuve-23-git-github-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/README.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-23-v1-a-valider/README.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/01-support-formateur-seance-24-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/01-support-formateur-seance-24-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/02-fiche-candidat-seance-24-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/02-fiche-candidat-seance-24-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/03-prompts-candidats-seance-24-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/03-prompts-candidats-seance-24-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/04-grille-controle-seance-24-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/04-grille-controle-seance-24-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/05-modele-preuve-24-documentation-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/05-modele-preuve-24-documentation-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/06-preuve-globale-module-06-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/06-preuve-globale-module-06-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/07-trame-presentation-orale-seance-24-v1-a-valider.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/07-trame-presentation-orale-seance-24-v1-a-valider.md"
+    },
+    {
+      "source": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/README.md",
+      "destination": "01-SEANCES/pack-documentaire-seance-24-v1-a-valider/README.md"
+    },
+    {
+      "source": "01-SEANCES/fiche-interactive-seance-22-module-06-ln-ia-v1-a-valider.html",
+      "destination": "01-SEANCES/fiche-interactive-seance-22-module-06-ln-ia-v1-a-valider.html"
+    },
+    {
+      "source": "02-GUIDES/glossaire-module-06-v1-a-valider.md",
+      "destination": "02-GUIDES/glossaire-module-06-v1-a-valider.md"
+    },
+    {
+      "source": "02-GUIDES/guide-securite-avant-git-github-v1-a-valider.md",
+      "destination": "02-GUIDES/guide-securite-avant-git-github-v1-a-valider.md"
+    },
+    {
+      "source": "02-GUIDES/guide-vscode-codex-atelier-ln-ia-v1-a-valider.md",
+      "destination": "02-GUIDES/guide-vscode-codex-atelier-ln-ia-v1-a-valider.md"
+    },
+    {
+      "source": "02-GUIDES/GUIDE-WORKFLOWS-PRATIQUE-MODULE-06-SEANCE-23-V1-A-VALIDER.md",
+      "destination": "02-GUIDES/GUIDE-WORKFLOWS-PRATIQUE-MODULE-06-SEANCE-23-V1-A-VALIDER.md"
+    },
+    {
+      "source": "GUIDE-PEDAGOGIQUE-GIT-GITHUB-PAGES-CODEX-MODULE06-LN-IA-V1-AVEC-COUVERTURE.pdf",
+      "destination": "02-GUIDES/guide-git-github-pages-module06-reference.pdf"
+    },
+    {
+      "source": "02-GUIDES/guide-bien-nommer-module-06-validé.pdf",
+      "destination": "02-GUIDES/guide-bien-nommer-reference.pdf"
+    },
+    {
+      "source": "03-MODELES/gitignore-modele.txt",
+      "destination": "03-MODELES/gitignore-modele.txt"
+    },
+    {
+      "source": "03-MODELES/modele-arborescence-projet.md",
+      "destination": "03-MODELES/modele-arborescence-projet.md"
+    },
+    {
+      "source": "03-MODELES/modele-convention-nommage.md",
+      "destination": "03-MODELES/modele-convention-nommage.md"
+    },
+    {
+      "source": "03-MODELES/modele-journal-decisions.md",
+      "destination": "03-MODELES/modele-journal-decisions.md"
+    },
+    {
+      "source": "03-MODELES/modele-rapport-apres-action.md",
+      "destination": "03-MODELES/modele-rapport-apres-action.md"
+    },
+    {
+      "source": "03-MODELES/modele-readme-projet.md",
+      "destination": "03-MODELES/modele-readme-projet.md"
+    },
+    {
+      "source": "03-MODELES/modele-workflow-production-v1.md",
+      "destination": "03-MODELES/modele-workflow-production-v1.md"
+    },
+    {
+      "source": "06-EVALUATION/matrice-competences-preuves-module-06-v1-a-valider.md",
+      "destination": "06-EVALUATION/matrice-competences-preuves-module-06-v1-a-valider.md"
+    },
+    {
+      "source": "prompt-cadrage-semaines-11-12-v3-a-valider.md",
+      "destination": "00-CADRAGE/prompt-cadrage-module06-automne.md"
+    }
+  ],
+  "medias_dedoublonnes": [
+    {
+      "retire": "projet-support/supports/seance-20/presentation/assets/logo-LN-IA.png",
+      "conserve": "logo-LN-IA.png"
+    },
+    {
+      "retire": "projet-support/supports/seance-20/guide/assets/logo-LN-IA.png",
+      "conserve": "logo-LN-IA.png"
+    },
+    {
+      "retire": "projet-support/assets/images/logo-ln-ia.png",
+      "conserve": "logo-LN-IA.png"
+    },
+    {
+      "retire": "assets/images/logo-ln-ia.png",
+      "conserve": "logo-LN-IA.png"
+    }
+  ],
+  "medias_sans_usage_ecartes": [
+    "assets/images/affiche-grand-prix-ln-ia.png",
+    "assets/images/affiche-module-06.png"
+  ],
+  "liens_html_manquants": [],
+  "liens_hors_pack": [],
+  "html": 23,
+  "json": 10
+}

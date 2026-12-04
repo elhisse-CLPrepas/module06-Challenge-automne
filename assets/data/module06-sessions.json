@@ -1,0 +1,84 @@
+{
+  "module": 6,
+  "version": "V2 — À VALIDER",
+  "auteur": "Prof. Abderrahman EL HISSE",
+  "duree": "90 à 120 minutes",
+  "sessions": [
+    {
+      "numero": 21,
+      "date": "2026-12-04",
+      "dateLabel": "Vendredi 4 décembre 2026",
+      "titre": "Comprendre et organiser son projet numérique",
+      "page": "index.html#parcours",
+      "objectif": "Inventorier un projet en lecture seule et proposer une organisation expliquée.",
+      "preparation": "Une copie du projet Module 05, ses fichiers et vos preuves existantes.",
+      "livrables": [
+        "06-workflows/arborescence-projet.md",
+        "06-workflows/convention-nommage.md",
+        "07-portfolio/preuve-21-organisation.md"
+      ],
+      "controle": "Montrer un inventaire, une arborescence commentée, cinq noms proposés et un risque. Distinguer proposition et action réalisée.",
+      "horaire": "",
+      "acces": "",
+      "supports": "",
+      "replay": ""
+    },
+    {
+      "numero": 22,
+      "date": "2026-12-07",
+      "dateLabel": "Lundi 7 décembre 2026",
+      "titre": "Manipuler dans l’atelier VS Code/Codex",
+      "page": "seance-22.html",
+      "objectif": "Conduire une amélioration documentaire limitée, la tester, relire le diff et préparer un commit local contrôlé.",
+      "preparation": "La même copie et les trois pièces S21 ; VS Code et le README du projet. Reprendre le dépôt existant.",
+      "livrables": [
+        "06-workflows/dossier-atelier-vscode-codex.md",
+        "06-workflows/journal-decisions.md",
+        "07-portfolio/preuve-22-atelier-numerique.md"
+      ],
+      "controle": "Montrer la racine, le prompt cadré, le diff, le résultat réel du test et le commit local ou sa cause de non-réalisation.",
+      "horaire": "",
+      "acces": "",
+      "supports": "",
+      "replay": ""
+    },
+    {
+      "numero": 23,
+      "date": "2026-12-11",
+      "dateLabel": "Vendredi 11 décembre 2026",
+      "titre": "Approfondir Git et GitHub",
+      "page": "seance-23.html",
+      "objectif": "Poursuivre l’historique de S22, maîtriser la sélection et les exclusions, puis comprendre le partage distant contrôlé.",
+      "preparation": "Le dépôt local de S22, son README, son historique et vos questions ; compte GitHub pour le parcours distant encadré.",
+      "livrables": [
+        "06-workflows/initiation-git-github.md",
+        "07-portfolio/preuve-23-git-github.md"
+      ],
+      "controle": "Montrer status, exclusions, diff indexé et historique ; indiquer le statut distant réel. Aucun second dépôt imbriqué.",
+      "horaire": "",
+      "acces": "",
+      "supports": "",
+      "replay": ""
+    },
+    {
+      "numero": 24,
+      "date": "2026-12-14",
+      "dateLabel": "Lundi 14 décembre 2026",
+      "titre": "Produire, contrôler et prouver",
+      "page": "seance-24.html",
+      "objectif": "Tester un workflow sur un changement réel, rendre le README transmissible et relier les quatre preuves.",
+      "preparation": "Le même projet, les preuves S21 à S23, le README et une amélioration réalisable en trente minutes.",
+      "livrables": [
+        "06-workflows/workflow-production-v1.md",
+        "README.md du projet (ou 06-workflows/README-projet.md comme brouillon de préparation)",
+        "07-portfolio/preuve-24-documentation.md",
+        "07-portfolio/preuves-module-06.md"
+      ],
+      "controle": "Montrer attendu/observé, workflow testé, README fidèle, quatre preuves et un oral de trois minutes ; le pilote décide de la validation.",
+      "horaire": "",
+      "acces": "",
+      "supports": "",
+      "replay": ""
+    }
+  ]
+}

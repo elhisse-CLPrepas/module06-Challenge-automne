@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "projet": "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-06\\_PREPARATION\\projet-support-module06",
+  "controles": [
+    {
+      "test": "source protégée",
+      "statut": "RÉUSSI",
+      "detail": "126 sources SHA256 inchangées ; aucun dépôt ou workflow hérité ; aucune destination de publication active."
+    },
+    {
+      "test": "entrée et interactions",
+      "statut": "RÉUSSI",
+      "detail": "Quatre séances Module05, ressources, filtre prompts et progression persistante avec clé Module06 séparée."
+    },
+    {
+      "test": "liens applicatifs et présentation",
+      "statut": "RÉUSSI",
+      "detail": "97 références locales accessibles dans six pages, y compris téléchargements et ressources de la présentation S20."
+    },
+    {
+      "test": "laboratoire JSON",
+      "statut": "RÉUSSI",
+      "detail": "7 scénarios exécutés ; erreurs contrôlées puis retour à six ressources."
+    },
+    {
+      "test": "présentation héritée",
+      "statut": "RÉUSSI",
+      "detail": "Au moins 22 diapositives et ressources locales chargées sans dépendance manquante."
+    },
+    {
+      "test": "mobile",
+      "statut": "RÉUSSI",
+      "detail": "Largeur 390 px sans débordement ; menu refermé après navigation."
+    },
+    {
+      "test": "PWA réelle",
+      "statut": "RÉUSSI",
+      "detail": "Worker contrôlant exclusivement /projet-support/, cache Module06 distinct ; accueil et laboratoire rechargés hors connexion."
+    },
+    {
+      "test": "erreurs navigateur",
+      "statut": "RÉUSSI",
+      "detail": "Aucune erreur JavaScript non gérée ni ressource locale manquante hors du scénario 404 volontaire du laboratoire."
+    }
+  ],
+  "limites": [
+    "Lecture du replay Drive non testée",
+    "Aucune publication ni action Git distante",
+    "Validation pédagogique à effectuer par le pilote"
+  ]
+}

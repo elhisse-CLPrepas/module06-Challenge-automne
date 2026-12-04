@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0",
+  "items": [
+    {
+      "id": "json",
+      "title": "Laboratoire JSON et DOM",
+      "level": "Pratique Module 05",
+      "objective": "Suivre URL → HTTP → JSON → validation → DOM sur les six ressources réelles.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Rendre le laboratoire consultable après une première visite."
+    },
+    {
+      "id": "etats",
+      "title": "Laboratoire des états",
+      "level": "Pratique Module 05",
+      "objective": "Comparer chargement, succès, vide et erreur avec les sept scénarios fournis.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Vérifier les retours d’état avec et sans connexion."
+    },
+    {
+      "id": "validation",
+      "title": "Validation et contenu sûr",
+      "level": "Pratique Module 05",
+      "objective": "Distinguer JSON invalide, mauvais schéma et texte dangereux rendu avec textContent.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Conserver le contrat de données dans le cache local."
+    },
+    {
+      "id": "flashcards",
+      "title": "Flashcards et accessibilité",
+      "level": "Pratique Module 05",
+      "objective": "Manipuler les questions et réponses au clavier puis observer la compréhension.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Retrouver les fiches dans une application installable."
+    }
+  ]
+}

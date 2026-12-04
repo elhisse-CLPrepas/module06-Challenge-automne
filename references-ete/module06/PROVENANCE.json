@@ -1,0 +1,27 @@
+[
+  {
+    "source": "C:\\DEV\\CHALLENGE-01-Juin-2026\\05-PROGRAMME-PEDAGOGIQUE\\MODULE-06\\01-SEANCES\\pack-documentaire-seance-22-v1-a-valider\\01-support-formateur-seance-22-v1-a-valider.md",
+    "copie": "references-ete\\module06\\support-formateur-S22.md",
+    "sha256": "baf103267cf81756add7ba0addce99942222338ffbd184059c3975fd5be4f466"
+  },
+  {
+    "source": "C:\\DEV\\CHALLENGE-01-Juin-2026\\05-PROGRAMME-PEDAGOGIQUE\\MODULE-06\\01-SEANCES\\pack-documentaire-seance-23-v1-a-valider\\01-support-formateur-seance-23-v1-a-valider.md",
+    "copie": "references-ete\\module06\\support-formateur-S23.md",
+    "sha256": "39168613b2e08575954230fa5a59c0c58f74596e108c3b8b29bdb90cfed64baa"
+  },
+  {
+    "source": "C:\\DEV\\CHALLENGE-01-Juin-2026\\05-PROGRAMME-PEDAGOGIQUE\\MODULE-06\\01-SEANCES\\pack-documentaire-seance-24-v1-a-valider\\01-support-formateur-seance-24-v1-a-valider.md",
+    "copie": "references-ete\\module06\\support-formateur-S24.md",
+    "sha256": "3f0e496c4ab71bdc13ceed7f40f83ee76854f0cae8d61307597ea475c9971692"
+  },
+  {
+    "source": "C:\\DEV\\CHALLENGE-01-Juin-2026\\05-PROGRAMME-PEDAGOGIQUE\\MODULE-06\\05-COMMUNICATION\\messages-annonce-et-suivi-module-06-v1-a-valider.md",
+    "copie": "references-ete\\module06\\messages-module06.md",
+    "sha256": "47adecb590704454655717c9bcd9997bac7484df78df6c504b2a60b08fce1b2f"
+  },
+  {
+    "source": "C:\\DEV\\CHALLENGE-01-Juin-2026\\05-PROGRAMME-PEDAGOGIQUE\\MODULE-06\\decisions-humaines-confirmees.md",
+    "copie": "references-ete\\module06\\decisions-humaines-2026-08-17.md",
+    "sha256": "e50131ae9a8d837fcddd95590d94cb4e614a8cb95b14f962f338d15ede8f7c3c"
+  }
+]

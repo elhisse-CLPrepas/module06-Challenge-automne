@@ -1,0 +1,37 @@
+import { readdir, readFile, writeFile, mkdir, cp, rename, stat } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import path from 'node:path';
+import { existsSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+const root=process.cwd(), out=path.join(root,'dist');
+const authorTool=path.resolve(root,'../../tools/auteur_module06.py');
+if(existsSync(authorTool)){const r=spawnSync('python',[authorTool],{encoding:'utf8'});if(r.status!==0)throw Error(r.stderr||'Intégration auteur impossible');console.log(r.stdout.trim());}
+const config=JSON.parse(await readFile('deployment.json','utf8'));
+const target=process.argv.includes('--cpanel')?'cpanel':'github';
+const publicUrl=config[target]?.url || '';
+if(publicUrl && !/^https:\/\//.test(publicUrl)) throw Error('URL HTTPS requise');
+if(path.dirname(out)!==root || path.basename(out)!=='dist')throw Error('Sortie hors périmètre');
+try{await stat(out);const archives=path.join(root,'archives-build');await mkdir(archives,{recursive:true});await rename(out,path.join(archives,'dist-'+Date.now()));}catch(error){if(error.code!=='ENOENT')throw error;}
+await mkdir(out,{recursive:true});
+for(const name of config.publish){await mkdir(path.dirname(path.join(out,name)),{recursive:true});await cp(path.join(root,name),path.join(out,name),{recursive:true});}
+let html=await readFile(path.join(out,'index.html'),'utf8');
+if(publicUrl){const base=publicUrl.replace(/\/?$/,'/');let tags='';if(!/<link[^>]+rel=["']canonical["']/i.test(html))tags+=`<link rel="canonical" href="${base}">`;if(!/<meta[^>]+property=["']og:url["']/i.test(html))tags+=`<meta property="og:url" content="${base}">`;if(!/<meta[^>]+property=["']og:image["']/i.test(html))tags+=`<meta property="og:image" content="${base}assets/og-cover.png">`;html=html.replace('</head>',tags+'</head>');}
+await writeFile(path.join(out,'index.html'),html);
+await writeFile(path.join(out,'.nojekyll'),'');
+if(target==='cpanel') await writeFile(path.join(out,'.htaccess'),'DirectoryIndex index.html\n<IfModule mod_headers.c>\n<FilesMatch "^(service-worker\\.js|manifest\\.webmanifest)$">\nHeader set Cache-Control "no-cache"\n</FilesMatch>\n</IfModule>\n');
+async function walk(dir){let files=[];for(const entry of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);files.push(...entry.isDirectory()?await walk(p):[p]);}return files;}
+const files=(await walk(out)).filter(p=>!p.endsWith('service-worker.js')&&!p.endsWith('.htaccess')).sort();
+const hash=createHash('sha256').update(await readFile(new URL(import.meta.url)));for(const p of files)hash.update(await readFile(p));
+const revision=hash.digest('hex').slice(0,16);
+// Le socle et le laboratoire restent légers ; les gros supports se mettent en cache à la consultation.
+const shell=files.map(p=>'./'+path.relative(out,p).split(path.sep).join('/')).filter(p=>!p.startsWith('./supports/')&&!p.startsWith('./.'));
+const sw=`const PREFIX=${JSON.stringify(config.cachePrefix)}+encodeURIComponent(self.registration.scope)+'-';
+const CACHE=PREFIX+${JSON.stringify(revision)};
+const SHELL=${JSON.stringify(shell)};
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;
+e.respondWith((async()=>{const c=await caches.open(CACHE);try{const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r;}catch(error){const hit=await c.match(e.request,{ignoreSearch:true});if(hit)return hit;if(e.request.mode==='navigate')return await c.match('./offline.html');throw error;}})());});`;
+await writeFile(path.join(out,'service-worker.js'),sw);
+await writeFile('service-worker.js',sw);
+console.log(JSON.stringify({target,publicUrl:publicUrl||'à renseigner',files:files.length,revision}));

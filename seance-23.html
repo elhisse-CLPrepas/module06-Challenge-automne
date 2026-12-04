@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#06142f"><title>Séance 23 — Approfondir Git et GitHub · Module 06 · LN-IA</title><link rel="stylesheet" href="assets/css/styles.css"><link rel="stylesheet" href="assets/css/module06.css">
+<!-- LNIA-AUTHOR-HEAD -->
+<meta name="author" content="Prof. Abderrahman EL HISSE">
+<meta name="description" content="Séance 23 — Approfondir Git et GitHub · Module 06 · LN-IA. Ressource pédagogique du Challenge 100 Jours, avec le Prof. Abderrahman EL HISSE et LAB-NUMÉRIQUE-IA.">
+<link rel="author" href="05-AUTEUR-LN-IA/index.html">
+<link rel="stylesheet" href="assets/css/auteur-footer.css">
+<script type="application/ld+json" id="lnia-author-schema">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person", "name": "Abderrahman EL HISSE", "honorificPrefix": "Prof.", "jobTitle": "Professeur agrégé de Physique · Coach certifié", "url": "https://elhisse-clprepas.github.io/auteur-ln-ia/", "image": "https://clprepas.com/atelier-module06-ln-ia/05-AUTEUR-LN-IA/assets/prof-el-hisse.png", "sameAs": ["https://clprepas.com/auteur/", "https://www.linkedin.com/in/abderrahman-el-hisse-556b693b5/", "https://www.facebook.com/abdou.elhisse/"], "affiliation": {"@type": "Organization", "name": "LAB-NUMÉRIQUE-IA"}}, {"@type": "WebPage", "name": "Séance 23 — Approfondir Git et GitHub · Module 06 · LN-IA", "inLanguage": "fr", "author": {"@id": "https://elhisse-clprepas.github.io/auteur-ln-ia/#person"}, "url": "https://clprepas.com/atelier-module06-ln-ia/seance-23.html"}]}</script>
+<link rel="canonical" href="https://clprepas.com/atelier-module06-ln-ia/seance-23.html">
+<!-- /LNIA-AUTHOR-HEAD -->
+</head>
+<body class="module-page"><a class="skip-link" href="#contenu">Aller au contenu</a><header class="module-nav"><a class="module-brand" href="parcours-module06.html"><img src="logo-LN-IA.png" alt="LN-IA — parcours du Module 06"></a><nav aria-label="Séances du Module 06"><a href="index.html#parcours">S21</a><a href="seance-22.html">S22</a><a href="seance-23.html">S23</a><a href="seance-24.html">S24</a><a href="03-MESSAGES-WhatsApp/index.html">Messages</a></nav></header><main id="contenu"><section class="section-dark module-hero"><div class="shell"><p class="eyebrow">Challenge 100 Jours · Relance automne 2026</p><h1>S23 · Approfondir Git et GitHub</h1><p><time datetime="2026-12-11">Vendredi 11 décembre 2026</time> · 90 à 120 minutes · Horaire à préciser</p><p class="lead">Poursuivre l’historique de S22, maîtriser la sélection et les exclusions, puis comprendre le partage distant contrôlé.</p><div class="hero-actions"><a class="button button-primary" href="#atelier">Commencer l’atelier</a><a class="button button-ghost" href="03-MESSAGES-WhatsApp/index.html">Messages des quatre séances</a></div></div></section>
+<div class="shell module-layout"><aside class="module-toc"><h2>Dans cette séance</h2><a href="#preparer">Préparer</a><a href="#partie-1">Approfondir Git et GitHub</a><a href="#partie-2">1. Intention</a><a href="#partie-3">2. Objectifs observables</a><a href="#partie-4">3. Modèle mental</a><a href="#partie-5">4. Vocabulaire</a><a href="#partie-6">5. Message d’ouverture</a><a href="#partie-7">6. Déroulé conseillé</a><a href="#partie-8">7. Pré-vol sécurité</a><a href="#partie-9">8. Manipulation Git locale</a><a href="#partie-10">9. Démonstration GitHub contrôlée</a><a href="#partie-11">10. Approfondissements facultatifs</a><a href="#partie-12">11. Erreurs fréquentes</a><a href="#partie-13">12. Commandes exclues de l’atelier</a><a href="#partie-14">13. Contrôle de fin</a><a href="#partie-15">14. Préparation de la séance 24</a><a href="#ressources">Documents et preuve</a></aside><div class="module-content"><section id="preparer"><h2>Préparer et conserver la continuité</h2><p>Le dépôt local de S22, son README, son historique et vos questions ; compte GitHub pour le parcours distant encadré.</p><p class="notice">Les contenus du challenge d’été ont été adaptés au calendrier d’automne. Leurs validations et résultats historiques ne valent pas validation de décembre. Le même projet accompagne S21 à S24.</p><h3>Résultat à montrer</h3><p>Montrer status, exclusions, diff indexé et historique ; indiquer le statut distant réel. Aucun second dépôt imbriqué.</p></section><article id="atelier"><p class="notice">Adaptation d’automne — Vendredi 11 décembre 2026. Source d’été conservée séparément ; ses validations et observations ne valent pas validation de cette relance.</p>
+<h3 id="partie-1">Approfondir Git et GitHub</h3>
+<p><strong>Version :</strong> V1 <strong>Statut de l’adaptation d’automne :</strong> V2 — À VALIDER <strong>Durée :</strong> 90 à 120 minutes</p>
+<h3 id="partie-2">1. Intention</h3>
+<p>Faire de Git une mémoire lisible du projet. Présenter GitHub comme une copie distante et un espace de collaboration qui exige un contrôle supplémentaire.</p>
+<h3 id="partie-3">2. Objectifs observables</h3>
+<p>Le candidat peut :</p>
+<ul><li>distinguer Git de GitHub ;</li><li>expliquer dossier de travail, index et commit ;</li><li>retrouver le dépôt de S22 et expliquer sa racine ;</li><li>lire <code>git status</code> ;</li><li>préparer un <code>.gitignore</code> ;</li><li>sélectionner des fichiers précis ;</li><li>examiner ce qui sera enregistré ;</li><li>créer un commit explicite ;</li><li>lire l’historique ;</li><li>expliquer les contrôles avant <code>push</code>.</li></ul>
+<h3 id="partie-4">3. Modèle mental</h3>
+<pre><code>DOSSIER DE TRAVAIL
+fichiers actuels
+        ↓ git add
+ZONE D’INDEX
+fichiers sélectionnés
+        ↓ git commit
+HISTORIQUE LOCAL
+version enregistrée
+        ↓ git push après autorisation
+DÉPÔT DISTANT GITHUB
+copie partagée selon les droits</code></pre>
+<h3 id="partie-5">4. Vocabulaire</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">Terme</th><th scope="col">Rôle</th></tr></thead><tbody><tr><td>Repository</td><td>Dossier suivi par Git</td></tr><tr><td>Working tree</td><td>Fichiers actuels du projet</td></tr><tr><td>Staging area</td><td>Sélection préparée pour le prochain commit</td></tr><tr><td>Commit</td><td>Enregistrement local identifié</td></tr><tr><td>Branche</td><td>Ligne de travail nommée</td></tr><tr><td>Remote</td><td>Adresse d’un dépôt distant</td></tr><tr><td>Push</td><td>Envoi de commits locaux vers le distant</td></tr><tr><td>Pull</td><td>Récupération et intégration de changements distants</td></tr><tr><td>Clone</td><td>Copie locale d’un dépôt distant</td></tr><tr><td><code>.gitignore</code></td><td>Liste des chemins que Git doit ignorer s’ils ne sont pas déjà suivis</td></tr></tbody></table></div>
+<h3 id="partie-6">5. Message d’ouverture</h3>
+<pre><code>Git garde l’histoire locale.
+GitHub facilite la copie distante et la collaboration.
+Un commit explique une étape utile.
+Le contrôle précède le partage.</code></pre>
+<h3 id="partie-7">6. Déroulé conseillé</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">Temps</th><th scope="col">Activité</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>0–15 min</td><td>Git, GitHub et modèle mental</td><td>Différences comprises</td></tr><tr><td>15–30 min</td><td>Audit sécurité du dossier</td><td>Périmètre propre</td></tr><tr><td>30–45 min</td><td>Relecture du dépôt de S22</td><td>Historique retrouvé</td></tr><tr><td>45–60 min</td><td><code>.gitignore</code> et <code>status</code></td><td>Fichiers maîtrisés</td></tr><tr><td>60–80 min</td><td>Sélection, revue et commit</td><td>Commit de progression</td></tr><tr><td>80–90 min</td><td>Lecture de l’historique</td><td>Commit retrouvé</td></tr><tr><td>90–105 min</td><td>GitHub privé en démonstration</td><td>Action distante comprise</td></tr><tr><td>105–120 min</td><td>Preuve et contrôle</td><td>Preuve 23 prête</td></tr></tbody></table></div>
+<h3 id="partie-8">7. Pré-vol sécurité</h3>
+<p>Avant chaque sélection, commit ou partage :</p>
+<pre><code>[ ] copie de travail correcte
+[ ] données personnelles retirées ou autorisées
+[ ] aucun mot de passe
+[ ] aucun token
+[ ] aucune clé API ou clé privée
+[ ] aucun fichier .env
+[ ] aucune liste nominative
+[ ] aucun export réel non anonymisé
+[ ] node_modules et caches exclus
+[ ] fichiers de sauvegarde inutiles exclus</code></pre>
+<h3 id="partie-9">8. Manipulation Git locale</h3>
+<p>Exécuter une commande à la fois.</p>
+<h4 id="sous-partie-103">8.1 Vérifier Git</h4>
+<pre><code>git --version</code></pre>
+<p>Noter le résultat réel.</p>
+<h4 id="sous-partie-111">8.2 Reprendre le dépôt de S22</h4>
+<p>Depuis la racine du projet, retrouver le dépôt existant avant toute initialisation :</p>
+<pre><code>git rev-parse --show-toplevel
+git status
+git log --oneline --decorate -n 5</code></pre>
+<p>Si aucun dépôt n’existe, expliquer pourquoi, vérifier l’absence de dépôt parent puis demander le périmètre applicable avant une initialisation. Ne pas créer de dépôt imbriqué.</p>
+<p>L’identité Git doit être configurée avec un nom et une adresse autorisés. Une adresse de commit peut apparaître dans l’historique partagé.</p>
+<h4 id="sous-partie-125">8.3 Préparer les exclusions</h4>
+<p>Créer et relire <code>.gitignore</code> avant de sélectionner les fichiers.</p>
+<h4 id="sous-partie-129">8.4 Sélectionner précisément</h4>
+<pre><code>git add README.md
+git add 06-workflows/
+git status --short
+git diff --cached</code></pre>
+<p>Éviter <code>git add .</code> tant que le candidat ne maîtrise pas le contenu complet du dossier.</p>
+<h4 id="sous-partie-140">8.5 Enregistrer</h4>
+<pre><code>git commit -m &quot;Documenter l’organisation du projet&quot;
+git log --oneline --decorate -n 5</code></pre>
+<p>Le message commence par un verbe d’action et décrit un résultat cohérent.</p>
+<h3 id="partie-10">9. Démonstration GitHub contrôlée</h3>
+<p>Après autorisation seulement :</p>
+<ol><li>créer un dépôt privé vide ;</li><li>ne pas ajouter automatiquement un README si le projet local en contient déjà un ;</li><li>copier l’adresse du dépôt ;</li><li>connecter le remote ;</li><li>vérifier le remote et le nom de branche réel ;</li><li>revoir le contenu local ;</li><li>pousser ;</li><li>contrôler le contenu visible sur GitHub.</li></ol>
+<pre><code>git remote add origin URL_DU_DEPOT
+git remote -v
+# La branche et la commande de push sont adaptées au dépôt identifié.
+# Aucun renommage de branche ou push automatique dans ce support.</code></pre>
+<p>Le formateur adapte l’authentification à l’environnement autorisé. Aucun token ne doit être collé dans un fichier ou une capture.</p>
+<h3 id="partie-11">10. Approfondissements facultatifs</h3>
+<ul><li>créer une branche courte ;</li><li>ouvrir une issue décrivant une amélioration ;</li><li>observer une pull request ;</li><li>comparer local et distant.</li></ul>
+<p>Ces notions ne sont pas nécessaires pour valider le socle de la séance 23.</p>
+<h3 id="partie-12">11. Erreurs fréquentes</h3>
+<ul><li>initialiser Git dans le mauvais dossier ;</li><li>ajouter des fichiers avant <code>.gitignore</code> ;</li><li>utiliser <code>git add .</code> sans lire le statut ;</li><li>créer un commit contenant plusieurs sujets ;</li><li>écrire <code>mise à jour</code> sans expliquer le changement ;</li><li>croire qu’un dépôt privé autorise tout contenu ;</li><li>confondre commit et push ;</li><li>exposer une adresse personnelle dans les captures ;</li><li>utiliser une commande destructive pour corriger une erreur simple.</li></ul>
+<h3 id="partie-13">12. Commandes exclues de l’atelier</h3>
+<pre><code>git reset --hard
+git clean -fd
+git push --force
+git filter-repo
+suppression distante</code></pre>
+<p>Une erreur doit être diagnostiquée avant toute tentative de correction.</p>
+<h3 id="partie-14">13. Contrôle de fin</h3>
+<p>Le candidat doit montrer :</p>
+<ul><li>le résultat de <code>git status</code> ;</li><li>le contenu de <code>.gitignore</code> ;</li><li>la sélection relue ;</li><li>le commit ;</li><li>l’historique ;</li><li>le contrôle sécurité ;</li><li>le statut distant réel : non créé, privé ou public autorisé ;</li><li>la preuve 23.</li></ul>
+<h3 id="partie-15">14. Préparation de la séance 24</h3>
+<p>Choisir un changement court à réaliser avec le workflow. Préparer les informations nécessaires au README.</p></article><section id="ressources"><h2>Livrables et documents</h2><pre><code>06-workflows/initiation-git-github.md
+07-portfolio/preuve-23-git-github.md</code></pre><ul><li><a href="01-SEANCES/pack-documentaire-seance-23-v1-a-valider/01-support-formateur-seance-23-v1-a-valider.md">01-support-formateur-seance-23-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-23-v1-a-valider/02-fiche-candidat-seance-23-v1-a-valider.md">02-fiche-candidat-seance-23-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-23-v1-a-valider/03-prompts-candidats-seance-23-v1-a-valider.md">03-prompts-candidats-seance-23-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-23-v1-a-valider/04-checklist-securite-git-github-seance-23-v1-a-valider.md">04-checklist-securite-git-github-seance-23-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-23-v1-a-valider/05-modele-preuve-23-git-github-v1-a-valider.md">05-modele-preuve-23-git-github-v1-a-valider</a></li><li><a href="01-SEANCES/pack-documentaire-seance-23-v1-a-valider/README.md">README</a></li></ul><p><a href="commandes-git.html">Repères Git</a> · <a href="02-GUIDES/guide-securite-avant-git-github-v1-a-valider.md">Guide de sécurité</a> · <a href="references-ete/module06/README.md">Provenance des sources d’été</a></p></section><nav class="hero-actions" aria-label="Continuité entre les séances"><a class="button" href="seance-22.html">← S22</a><a class="button" href="seance-24.html">S24 →</a></nav></div></div></main><footer><div class="shell">LAB-NUMÉRIQUE-IA · Prof. Abderrahman EL HISSE · Adaptation d’automne V2 — À VALIDER<br><a href="parcours-module06.html">Parcours des quatre séances</a> · <a href="03-MESSAGES-WhatsApp/index.html">Studio Messages commun</a> · <a href="SYNCHRONISATION.md">Sources et mise à jour</a></div>
+<!-- LNIA-AUTHOR-START -->
+<section id="lnia-author" class="lnia-author-card" aria-labelledby="lnia-author-title">
+ <a class="lnia-author-portrait" href="05-AUTEUR-LN-IA/index.html" rel="author"><img src="05-AUTEUR-LN-IA/assets/prof-el-hisse.png" alt="Portrait du Prof. Abderrahman EL HISSE, auteur et pilote pédagogique LN-IA" width="112" height="112" loading="lazy" decoding="sync"></a>
+ <div class="lnia-author-copy"><p class="lnia-author-eyebrow">L’AUTEUR · LE PILOTAGE PÉDAGOGIQUE</p><h2 id="lnia-author-title"><a href="05-AUTEUR-LN-IA/index.html" rel="author">Prof. Abderrahman EL HISSE</a></h2><p class="lnia-author-role">Professeur agrégé de Physique · Coach certifié</p><p>Auteur et pilote pédagogique du Challenge 100 Jours LN-IA. Une pédagogie qui associe rigueur scientifique, pratique numérique et contrôle humain.</p><nav aria-label="En savoir plus sur l’auteur"><a class="lnia-author-button" href="05-AUTEUR-LN-IA/index.html" rel="author">Découvrir l’auteur et son parcours</a><a href="mailto:elhisse@clprepas.com">Contacter l’auteur</a></nav></div>
+ <a class="lnia-author-logo" href="05-AUTEUR-LN-IA/index.html"><img src="05-AUTEUR-LN-IA/assets/logo-LN-IA.png" alt="LAB-NUMÉRIQUE-IA — LN-IA" width="160" height="80" loading="lazy"></a>
+</section>
+<!-- LNIA-AUTHOR-END -->
+</footer><script src="assets/js/app.js"></script></body></html>

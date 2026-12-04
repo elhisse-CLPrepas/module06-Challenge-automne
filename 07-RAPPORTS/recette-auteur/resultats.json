@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "controles": [
+    {
+      "test": "HTML et JSON-LD",
+      "statut": "RÉUSSI",
+      "detail": "35 pages source et construites : une carte auteur et un graphe Person/WebPage ou ProfilePage par page."
+    },
+    {
+      "test": "liens et ressources",
+      "statut": "RÉUSSI",
+      "detail": "Onze pages représentatives dont sources et build : photo, logo et lien auteur accessibles, pied de page visible."
+    },
+    {
+      "test": "lisibilité mobile",
+      "statut": "RÉUSSI",
+      "detail": "Cinq pages vérifiées à 390 px, sans débordement horizontal ; carte et liens visibles."
+    },
+    {
+      "test": "intégrité fonctionnelle",
+      "statut": "RÉUSSI",
+      "detail": "Aucune erreur JavaScript pendant les contrôles ; noindex du studio privé conservé."
+    }
+  ],
+  "limites": [
+    "URL publique du Module06 non fournie : canoniques et sitemap non générés",
+    "Indexation et résultats enrichis publics NON TESTÉS",
+    "Aucune publication distante effectuée"
+  ]
+}
